@@ -8,7 +8,8 @@ FreeSynergy-Net/fs-types 0.0.7 fs-types fs-conformance fs-records
 # FIRST VERSION = the first version that is NOT yet a tag of the repo, so no old tag is ever pulled: a tag >= the first version is taken, and an old tag with git dependencies
 # would be red and block all later tags (S3 of docs/crate-index.md). fs-capnpc (package `capnp-compiler`, tags to v0.2.2, main 0.2.3) starts at 0.2.3; fs-interfaces (tags to v0.1.1) at 0.2.0; fs-rpc (tags to v0.1.3, main 0.1.4) at 0.1.4.
 # Crates marked `publish = false` are not listed (they cannot go into a registry). No tag >= the first version exists yet for the repos below: nothing is pulled until the owner tags it.
-FreeSynergy-Net/fs-capnpc 0.2.3 capnp-compiler
+# NOT ACTIVE (decision 8e, 30 Nov. 2026): `capnp-compiler` stays on crates.io as the ONE source; index entries cannot be taken back, so no second source. fs-capnpc is part of W1 step 4 - decide again then.
+# FreeSynergy-Net/fs-capnpc 0.2.3 capnp-compiler
 FreeSynergy-Net/fs-objects 0.1.0 fs-objects
 FreeSynergy-Net/fs-jscalendar 0.1.0 fs-jscalendar
 FreeSynergy-Net/fs-lib-jscontact 0.1.0 fs-lib-jscontact
@@ -20,3 +21,8 @@ FreeSynergy-Net/fs-tally 0.1.0 fs-tally
 # FreeSynergy-Net/fs-modules-person 0.1.0 fs-person fs-person-service   # blocker: depends on fs-rpc, fs-module, fs-person-directory
 # fs-modules-planning: NOT PREPARED: `fs-tasks-core` depends on `fs-rank` and `fs-modules-planning` on `fs-tasks-sample`, both `publish = false`; Cargo.toml must change first (owner C3, step 6)
 # fs-modules-event, fs-modules-settings, fs-components-words, fs-components-mf2: no repo of this name in FreeSynergy-Net; words, mf2 and `fs-settings` are crates INSIDE the repo FreeSynergy-Net/fs-components (card for step 5)
+# PREPARED, NOT YET ACTIVE (fs-components, only the crates WITHOUT Blinc and without a git dependency; ring order: after fs-types, words -> mf2):
+# Package names read from crates/*/Cargo.toml of fs-components main 0025178: `fs-components-words`, `fs-components-mf2` (both publishable: no `publish = false`, only path+version or crates.io dependencies).
+# BLOCKER 1 (first version): the repo already has the tag v0.1.0 (= workspace version 0.1.0), so `0.1.0` would pull an old tag. The first version must be a version that is NOT yet a tag: 0.1.1 (the workspace version must be raised to 0.1.1 first).
+# BLOCKER 2: `fs-settings` (crate of the same repo) has `fs-types` and `fs-conformance` as git dependencies (rev ddd9e136, workspace Cargo.toml) -> gate 2 red; it needs fs-types as a registry version first. It is NOT in the line.
+# FreeSynergy-Net/fs-components 0.1.1 fs-components-words fs-components-mf2
