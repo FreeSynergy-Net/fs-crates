@@ -19,6 +19,7 @@ FreeSynergy-Net/fs-lib-signature 0.1.0 fs-lib-signature
 FreeSynergy-Net/fs-lib-tuf 0.1.0 fs-lib-tuf
 FreeSynergy-Net/fs-lib-appstream 0.1.0 fs-lib-appstream
 FreeSynergy-Net/fs-interfaces 0.4.0 fs-interfaces fs-person-directory fs-module
+FreeSynergy-Net/fs-interfaces 0.4.2 fs-group-directory
 FreeSynergy-Net/fs-rpc 0.2.0 fs-trusted-path fs-rpc fs-settings-rpc
 FreeSynergy-Net/fs-modules-person 0.1.0 fs-person fs-person-service
 # fs-modules-planning: NOT PREPARED: `fs-tasks-core` depends on `fs-rank` and `fs-modules-planning` on `fs-tasks-sample`, both `publish = false`; Cargo.toml must change first (owner C3, step 6)
