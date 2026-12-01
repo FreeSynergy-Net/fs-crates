@@ -22,7 +22,6 @@ FreeSynergy-Net/fs-tally 0.1.0 fs-tally
 # fs-modules-planning: NOT PREPARED: `fs-tasks-core` depends on `fs-rank` and `fs-modules-planning` on `fs-tasks-sample`, both `publish = false`; Cargo.toml must change first (owner C3, step 6)
 # fs-modules-event, fs-modules-settings, fs-components-words, fs-components-mf2: no repo of this name in FreeSynergy-Net; words, mf2 and `fs-settings` are crates INSIDE the repo FreeSynergy-Net/fs-components (card for step 5)
 # fs-components (W1 step 5): only the crates WITHOUT Blinc and without a git dependency; ring order after fs-types: words -> mf2 -> settings.
-# FIRST VERSION 0.1.1: the repo already has the tag v0.1.0, so 0.1.0 would pull an old tag (the workspace version is 0.1.1 since fs-components main, branch w1-step5).
+# FIRST VERSION 0.1.2 (01.12.2026): v0.1.0 and v0.1.1 are tags of the repo but 0.1.1 cannot be packed (no `publish = ["freesynergy"]` in words, mf2, fs-settings, index run 46664472510); 0.1.2 has the field (fs-components main, branch w1-publish-0-1-2, CI-probe run 46666804872 with rustc 1.99.1: cargo package of all three rc=0), so no old tag is pulled.
 # `fs-settings` depends on fs-types + fs-conformance (registry `freesynergy`, 0.1.0) and on words (same line, before it; mf2 only as dev-dependency, which the ring order keeps before it anyway); the rest of the repo depends on Blinc (git) and stays out.
-# INACTIVE 01.12.2026: cargo package for fs-components-mf2 fails in the index run: no matching package named fs-components-words in the freesynergy index (run 46664472510). Card: FEATURES-OFFEN `C4 · fs-components index`; active again when `cargo package` for fs-components-mf2 is green.
-# FreeSynergy-Net/fs-components 0.1.1 fs-components-words fs-components-mf2 fs-settings
+FreeSynergy-Net/fs-components 0.1.2 fs-components-words fs-components-mf2 fs-settings
