@@ -21,8 +21,7 @@ FreeSynergy-Net/fs-tally 0.1.0 fs-tally
 # FreeSynergy-Net/fs-modules-person 0.1.0 fs-person fs-person-service   # blocker: depends on fs-rpc, fs-module, fs-person-directory
 # fs-modules-planning: NOT PREPARED: `fs-tasks-core` depends on `fs-rank` and `fs-modules-planning` on `fs-tasks-sample`, both `publish = false`; Cargo.toml must change first (owner C3, step 6)
 # fs-modules-event, fs-modules-settings, fs-components-words, fs-components-mf2: no repo of this name in FreeSynergy-Net; words, mf2 and `fs-settings` are crates INSIDE the repo FreeSynergy-Net/fs-components (card for step 5)
-# PREPARED, NOT YET ACTIVE (fs-components, only the crates WITHOUT Blinc and without a git dependency; ring order: after fs-types, words -> mf2):
-# Package names read from crates/*/Cargo.toml of fs-components main 0025178: `fs-components-words`, `fs-components-mf2` (both publishable: no `publish = false`, only path+version or crates.io dependencies).
-# BLOCKER 1 (first version): the repo already has the tag v0.1.0 (= workspace version 0.1.0), so `0.1.0` would pull an old tag. The first version must be a version that is NOT yet a tag: 0.1.1 (the workspace version must be raised to 0.1.1 first).
-# BLOCKER 2: `fs-settings` (crate of the same repo) has `fs-types` and `fs-conformance` as git dependencies (rev ddd9e136, workspace Cargo.toml) -> gate 2 red; it needs fs-types as a registry version first. It is NOT in the line.
-# FreeSynergy-Net/fs-components 0.1.1 fs-components-words fs-components-mf2
+# fs-components (W1 step 5): only the crates WITHOUT Blinc and without a git dependency; ring order after fs-types: words -> mf2 -> settings.
+# FIRST VERSION 0.1.1: the repo already has the tag v0.1.0, so 0.1.0 would pull an old tag (the workspace version is 0.1.1 on branch unreviewed/w1-step5).
+# `fs-settings` depends on fs-types + fs-conformance (registry `freesynergy`, 0.1.0) and on words, mf2 (same line, before it); the rest of the repo depends on Blinc (git) and stays out.
+FreeSynergy-Net/fs-components 0.1.1 fs-components-words fs-components-mf2 fs-settings
