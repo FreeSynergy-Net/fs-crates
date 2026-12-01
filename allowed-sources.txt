@@ -4,7 +4,7 @@
 FreeSynergy-Net/fs-types 0.0.7 fs-types fs-conformance fs-records
 
 # --- W1 (versions instead of rev pins, 30 Nov. 2026): the own libraries become versions of this registry. ---
-# ORDER (a package only after what it depends on, across lines too): fs-types -> fs-capnpc -> fs-objects, fs-jscalendar, fs-lib-jscontact, fs-ballot, fs-tally -> fs-interfaces -> fs-rpc -> modules.
+# ORDER (a package only after what it depends on, across lines too): fs-types -> fs-capnpc -> fs-objects, fs-jscalendar, fs-lib-jscontact, fs-ballot, fs-tally -> fs-interfaces -> fs-rpc -> modules (fs-module-event only after fs-interfaces (fs-events, fs-person-directory, fs-module) and fs-modules-person (fs-person-service), because fs-event-service depends on them).
 # FIRST VERSION = the first version that is NOT yet a tag of the repo, so no old tag is ever pulled: a tag >= the first version is taken, and an old tag with git dependencies
 # would be red and block all later tags (S3 of docs/crate-index.md). fs-capnpc (package `capnp-compiler`, tags to v0.2.2, main 0.2.3) starts at 0.2.3; fs-interfaces (tags to v0.1.1) at 0.2.0; fs-rpc (tags to v0.1.3, main 0.1.4, now v0.2.0) at 0.2.0.
 # Crates marked `publish = false` are not listed (they cannot go into a registry). No tag >= the first version exists yet for the repos below: nothing is pulled until the owner tags it.
@@ -25,6 +25,7 @@ FreeSynergy-Net/fs-interfaces 0.4.2 fs-group-directory
 FreeSynergy-Net/fs-rpc 0.2.0 fs-trusted-path fs-rpc fs-settings-rpc
 FreeSynergy-Net/fs-modules-person 0.1.0 fs-person fs-person-service
 FreeSynergy-Net/fs-modules-planning 0.1.0 fs-rank fs-tasks-core fs-tasks-sample fs-modules-planning-client fs-modules-planning
+FreeSynergy-Net/fs-module-event 0.1.0 fs-event fs-event-service
 # fs-modules-event, fs-modules-settings, fs-components-words, fs-components-mf2: no repo of this name in FreeSynergy-Net; words, mf2 and `fs-settings` are crates INSIDE the repo FreeSynergy-Net/fs-components (card for step 5)
 # fs-components (W1 step 5): only the crates WITHOUT Blinc and without a git dependency; ring order after fs-types: words -> mf2 -> settings.
 # FIRST VERSION 0.1.2 (01.12.2026): v0.1.0 and v0.1.1 are tags of the repo but 0.1.1 cannot be packed (no `publish = ["freesynergy"]` in words, mf2, fs-settings, index run 46664472510); 0.1.2 has the field (fs-components main, branch w1-publish-0-1-2, CI-probe run 46666804872 with rustc 1.99.1: cargo package of all three rc=0), so no old tag is pulled.
