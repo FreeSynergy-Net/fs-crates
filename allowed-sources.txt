@@ -21,7 +21,7 @@ FreeSynergy-Net/fs-lib-appstream 0.1.0 fs-lib-appstream
 FreeSynergy-Net/fs-interfaces 0.4.0 fs-interfaces fs-person-directory fs-module
 FreeSynergy-Net/fs-rpc 0.2.0 fs-trusted-path fs-rpc fs-settings-rpc
 FreeSynergy-Net/fs-modules-person 0.1.0 fs-person fs-person-service
-# fs-modules-planning: NOT PREPARED: `fs-tasks-core` depends on `fs-rank` and `fs-modules-planning` on `fs-tasks-sample`, both `publish = false`; Cargo.toml must change first (owner C3, step 6)
+FreeSynergy-Net/fs-modules-planning 0.1.0 fs-rank fs-tasks-core fs-tasks-sample fs-modules-planning-client fs-modules-planning
 # fs-modules-event, fs-modules-settings, fs-components-words, fs-components-mf2: no repo of this name in FreeSynergy-Net; words, mf2 and `fs-settings` are crates INSIDE the repo FreeSynergy-Net/fs-components (card for step 5)
 # fs-components (W1 step 5): only the crates WITHOUT Blinc and without a git dependency; ring order after fs-types: words -> mf2 -> settings.
 # FIRST VERSION 0.1.2 (01.12.2026): v0.1.0 and v0.1.1 are tags of the repo but 0.1.1 cannot be packed (no `publish = ["freesynergy"]` in words, mf2, fs-settings, index run 46664472510); 0.1.2 has the field (fs-components main, branch w1-publish-0-1-2, CI-probe run 46666804872 with rustc 1.99.1: cargo package of all three rc=0), so no old tag is pulled.
