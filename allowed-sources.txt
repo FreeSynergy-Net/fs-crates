@@ -19,6 +19,8 @@ FreeSynergy-Net/fs-lib-signature 0.1.0 fs-lib-signature
 FreeSynergy-Net/fs-lib-tuf 0.1.0 fs-lib-tuf
 FreeSynergy-Net/fs-lib-appstream 0.1.0 fs-lib-appstream
 FreeSynergy-Net/fs-interfaces 0.4.0 fs-interfaces fs-person-directory fs-module
+# fs-events (01.12.2026): `publish = ["freesynergy"]` only from 0.4.1 on (the tag v0.4.0 has `publish = false`, so it cannot be packed: its own line with first version 0.4.1, after the line above because it depends on fs-person-directory of the same tag).
+FreeSynergy-Net/fs-interfaces 0.4.1 fs-events
 FreeSynergy-Net/fs-rpc 0.2.0 fs-trusted-path fs-rpc fs-settings-rpc
 FreeSynergy-Net/fs-modules-person 0.1.0 fs-person fs-person-service
 # fs-modules-planning: NOT PREPARED: `fs-tasks-core` depends on `fs-rank` and `fs-modules-planning` on `fs-tasks-sample`, both `publish = false`; Cargo.toml must change first (owner C3, step 6)
