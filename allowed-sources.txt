@@ -17,6 +17,7 @@ FreeSynergy-Net/fs-ballot 0.1.0 fs-ballot
 FreeSynergy-Net/fs-tally 0.1.0 fs-tally
 FreeSynergy-Net/fs-lib-signature 0.1.0 fs-lib-signature
 FreeSynergy-Net/fs-lib-tuf 0.1.0 fs-lib-tuf
+FreeSynergy-Net/fs-lib-appstream 0.1.0 fs-lib-appstream
 # PREPARED, NOT YET ACTIVE (uncomment in the step of the owner, when the blocker is solved; then it is a reviewed change again):
 FreeSynergy-Net/fs-interfaces 0.4.0 fs-interfaces fs-person-directory fs-module
 # FreeSynergy-Net/fs-rpc 0.1.4 fs-trusted-path fs-rpc fs-settings-rpc   # blocker: depends on `fs-module` (fs-interfaces), `fs-settings` (repo fs-components), `fs-conformance` and the planned type crate of fs-objects
