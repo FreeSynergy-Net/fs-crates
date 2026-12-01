@@ -21,6 +21,7 @@ FreeSynergy-Net/fs-lib-appstream 0.1.0 fs-lib-appstream
 FreeSynergy-Net/fs-interfaces 0.4.0 fs-interfaces fs-person-directory fs-module
 # fs-events (01.12.2026): `publish = ["freesynergy"]` only from 0.4.1 on (the tag v0.4.0 has `publish = false`, so it cannot be packed: its own line with first version 0.4.1, after the line above because it depends on fs-person-directory of the same tag).
 FreeSynergy-Net/fs-interfaces 0.4.1 fs-events
+FreeSynergy-Net/fs-interfaces 0.4.2 fs-group-directory
 FreeSynergy-Net/fs-rpc 0.2.0 fs-trusted-path fs-rpc fs-settings-rpc
 FreeSynergy-Net/fs-modules-person 0.1.0 fs-person fs-person-service
 FreeSynergy-Net/fs-modules-planning 0.1.0 fs-rank fs-tasks-core fs-tasks-sample fs-modules-planning-client fs-modules-planning
