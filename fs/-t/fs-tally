@@ -1,0 +1,1 @@
+{"name":"fs-tally","vers":"0.1.0","deps":[{"name":"thiserror","req":"^2","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","registry":"https://github.com/rust-lang/crates.io-index","package":null}],"features":{},"cksum":"fdbf2068220db2d7f34ae0021747b63c6fe4628bc8ef565895092a5989456eaf","yanked":false,"links":null}
