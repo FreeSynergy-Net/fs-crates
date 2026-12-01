@@ -10,7 +10,7 @@ FreeSynergy-Net/fs-types 0.0.7 fs-types fs-conformance fs-records
 # Crates marked `publish = false` are not listed (they cannot go into a registry). No tag >= the first version exists yet for the repos below: nothing is pulled until the owner tags it.
 # NOT ACTIVE (decision 8e, 30 Nov. 2026): `capnp-compiler` stays on crates.io as the ONE source; index entries cannot be taken back, so no second source. fs-capnpc is part of W1 step 4 - decide again then.
 # FreeSynergy-Net/fs-capnpc 0.2.3 capnp-compiler
-FreeSynergy-Net/fs-objects 0.1.0 fs-objects
+FreeSynergy-Net/fs-objects 0.1.0 fs-object-model fs-objects
 FreeSynergy-Net/fs-jscalendar 0.1.0 fs-jscalendar
 FreeSynergy-Net/fs-lib-jscontact 0.1.0 fs-lib-jscontact
 FreeSynergy-Net/fs-ballot 0.1.0 fs-ballot
