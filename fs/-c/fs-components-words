@@ -2,5 +2,5 @@
 {"name":"fs-components-words","vers":"0.1.3","deps":[],"features":{},"cksum":"bf4470fcb206e4af05c2195145df7fdfe9b570d4e472a2c8b616e56d3c3a1f31","yanked":false,"links":null}
 {"name":"fs-components-words","vers":"0.1.4","deps":[],"features":{},"cksum":"2baf71b9fe6d5101a08d1148ac712a97e07e6a574eac56a00212e989a4bfa245","yanked":false,"links":null}
 {"name":"fs-components-words","vers":"0.1.5","deps":[],"features":{},"cksum":"b55935c48fa9f451e4beb8ae306d55a9651ce45119082b833cbbf6083aec233b","yanked":false,"links":null}
-{"name":"fs-components-words","vers":"0.2.0","deps":[],"features":{},"cksum":"c42f7ddd42f42c5da6877852b61e904ecb77508325411d816d57bd0ec01e2d8f","yanked":false,"links":null}
+{"name":"fs-components-words","vers":"0.2.0","deps":[],"features":{},"cksum":"c42f7ddd42f42c5da6877852b61e904ecb77508325411d816d57bd0ec01e2d8f","yanked":true,"links":null}
 {"name":"fs-components-words","vers":"0.2.1","deps":[],"features":{},"cksum":"506d7ab3fbbd5ea0d330e56420f9af7ca4a080852b666a0fdc87532812ebb61a","yanked":false,"links":null}
