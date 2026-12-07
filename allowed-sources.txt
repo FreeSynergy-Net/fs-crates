@@ -37,3 +37,5 @@ FreeSynergy-Net/fs-module-event 0.1.0 fs-event fs-event-service
 # FIRST VERSION 0.1.2 (01.12.2026): v0.1.0 and v0.1.1 are tags of the repo but 0.1.1 cannot be packed (no `publish = ["freesynergy"]` in words, mf2, fs-settings, index run 46664472510); 0.1.2 has the field (fs-components main, branch w1-publish-0-1-2, CI-probe run 46666804872 with rustc 1.99.1: cargo package of all three rc=0), so no old tag is pulled.
 # `fs-settings` depends on fs-types + fs-conformance (registry `freesynergy`, 0.1.0) and on words (same line, before it; mf2 only as dev-dependency, which the ring order keeps before it anyway); the rest of the repo depends on Blinc (git) and stays out.
 FreeSynergy-Net/fs-components 0.1.2 fs-components-words fs-components-mf2 fs-settings
+# fs-lib-rank (07.12.2026, RF-6): own repo; new crate name, the planning line keeps fs-rank until planning drops it.
+FreeSynergy-Net/fs-lib-rank 0.1.0 fs-lib-rank
