@@ -18,8 +18,9 @@ FreeSynergy-Net/fs-tally 0.1.0 fs-tally
 FreeSynergy-Net/fs-lib-signature 0.1.0 fs-lib-signature
 FreeSynergy-Net/fs-lib-tuf 0.1.0 fs-lib-tuf
 FreeSynergy-Net/fs-lib-appstream 0.1.0 fs-lib-appstream
-# 0.5.4 (07.12.2026): the leaf registry crate first - fs-interfaces depends on it.
-FreeSynergy-Net/fs-interfaces 0.5.4 fs-kernel-registry
+# The leaf registry crate FIRST (07.12.2026): fs-interfaces >= 0.5.4 depends on it. The tool orders the lines of ONE repo name by version, and repos by their
+# first line, so this line carries the repo's new name (fs-kernel-interfaces, same repository) to be a block of its own before fs-interfaces.
+FreeSynergy-Net/fs-kernel-interfaces 0.5.4 fs-kernel-registry
 FreeSynergy-Net/fs-interfaces 0.4.0 fs-interfaces fs-person-directory fs-module
 # fs-events (01.12.2026): `publish = ["freesynergy"]` only from 0.4.1 on (the tag v0.4.0 has `publish = false`, so it cannot be packed: its own line with first version 0.4.1, after the line above because it depends on fs-person-directory of the same tag).
 FreeSynergy-Net/fs-interfaces 0.4.1 fs-events
