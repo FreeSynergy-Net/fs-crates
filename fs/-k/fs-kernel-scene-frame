@@ -1,0 +1,1 @@
+{"name":"fs-kernel-scene-frame","vers":"0.5.4","deps":[{"name":"fs-kernel-registry","req":"^0.5.4","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","registry":null,"package":null}],"features":{},"cksum":"03ba74db2ddbb76b9f0b05b7eff9c4e3c7378148935e170b0ee3e7282bb60751","yanked":false,"links":null}
