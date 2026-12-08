@@ -28,7 +28,12 @@ FreeSynergy-Net/fs-interfaces 0.4.2 fs-group-directory
 # scene contracts and their shared-memory transport (07.12.2026), after fs-interfaces and fs-kernel-registry.
 FreeSynergy-Net/fs-interfaces 0.5.4 fs-kernel-scene-frame fs-kernel-scene-stage
 FreeSynergy-Net/fs-scene-transport-shm 0.1.0 fs-scene-transport-shm
-FreeSynergy-Net/fs-rpc 0.2.0 fs-trusted-path fs-rpc fs-settings-rpc
+# The repository is named fs-kernel-rpc now (08.12.2026). v0.2.0 to v0.4.0 were entered under `source: FreeSynergy-Net/fs-rpc`: the moved-tag check looks up the name of this line,
+# so for those five tags it finds no record any more (nothing is entered twice: all their versions are in the index).
+FreeSynergy-Net/fs-kernel-rpc 0.2.0 fs-trusted-path fs-rpc fs-settings-rpc
+# New crates of fs-kernel-rpc, in no tag yet. A tag >= 0.5.0 MUST contain both, else the run is red and blocks every later tag of all repos: fs-kernel-providers is not on main of
+# fs-kernel-rpc yet (branch unreviewed/providers-table), so v0.5.0 is tagged only after it has landed there.
+FreeSynergy-Net/fs-kernel-rpc 0.5.0 fs-kernel-service-kit fs-kernel-providers
 FreeSynergy-Net/fs-modules-person 0.1.0 fs-person fs-person-service
 FreeSynergy-Net/fs-modules-planning 0.1.0 fs-rank fs-tasks-core fs-tasks-sample fs-modules-planning-client fs-modules-planning
 FreeSynergy-Net/fs-module-event 0.1.0 fs-event fs-event-service
