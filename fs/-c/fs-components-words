@@ -10,3 +10,4 @@
 {"name":"fs-components-words","vers":"0.2.5","deps":[],"features":{},"cksum":"34b50977eb0bce7592ca90cc93c4fddd5ef9e09f0da417d906d5bfea1bbfbf6a","yanked":false,"links":null}
 {"name":"fs-components-words","vers":"0.3.1","deps":[],"features":{},"cksum":"c78858575f69557b2302070b3932c6b823320d77ee29282529ec9110b6404dfa","yanked":false,"links":null}
 {"name":"fs-components-words","vers":"0.3.2","deps":[],"features":{},"cksum":"b41accaa94c0a28289073b0719e43bdcfaf66660a55af1c6abd0487b202cdcb5","yanked":false,"links":null}
+{"name":"fs-components-words","vers":"0.4.0","deps":[],"features":{},"cksum":"c909c7b143cc35ee4b0ea06e97e8ad8adc646566f77bd29aa78713f7b7ad3986","yanked":false,"links":null}
