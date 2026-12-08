@@ -18,8 +18,10 @@ FreeSynergy-Net/fs-tally 0.1.0 fs-tally
 FreeSynergy-Net/fs-lib-signature 0.1.0 fs-lib-signature
 FreeSynergy-Net/fs-lib-tuf 0.1.0 fs-lib-tuf
 FreeSynergy-Net/fs-lib-appstream 0.1.0 fs-lib-appstream
-# The interfaces repository: ONE repo name on ALL its lines, the canonical fs-kernel-interfaces (08.12.2026). Two names are two scan units of one tag, and a package of one unit
-# then does not find its sibling of the same version (that turned the index red). Never add a line of this repository under the old name fs-interfaces (`fs-interfaces` stays the name of a package).
+# The interfaces repository: ONE repo name on ALL its lines, the canonical fs-kernel-interfaces (08.12.2026).
+# Two names are two scan units of one tag: the second one needs the staged registry of the first, and under it cargo does not find the crates it packages together (that turned the index
+# red). One name ends that for this repository. The limit of the tool itself stays: a tag whose crates depend on each other AND on a crate of ANOTHER tag of the same run is still red,
+# so tag one repository per index run. Never add a line of this repository under the old name fs-interfaces (`fs-interfaces` stays the name of a package).
 # A line gives each package its first version; the tool joins the lines of the repo, cargo packages them together and `scan` enters them dependencies first, so the line order is only for the
 # reader (by first version, then what is needed first: events needs person-directory, interfaces >= 0.5.4 needs kernel-registry, >= 0.5.5 needs kernel-formats).
 # v0.4.0 to v0.5.3 (and most crates of v0.5.4 and v0.5.5) were entered under `source: FreeSynergy-Net/fs-interfaces`: the moved-tag check looks up the name of this line, so for
