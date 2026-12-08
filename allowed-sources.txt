@@ -42,6 +42,8 @@ FreeSynergy-Net/fs-kernel-rpc 0.2.0 fs-trusted-path fs-rpc fs-settings-rpc
 # New crates of fs-kernel-rpc, in no tag yet. A tag >= 0.5.0 MUST contain both, else the run is red and blocks every later tag of all repos: fs-kernel-providers is not on main of
 # fs-kernel-rpc yet (branch unreviewed/providers-table), so v0.5.0 is tagged only after it has landed there.
 FreeSynergy-Net/fs-kernel-rpc 0.5.0 fs-kernel-service-kit fs-kernel-providers
+# New crates of fs-kernel-rpc from 0.6.0 (08.12.2026). A tag >= 0.6.0 MUST contain both, else the run is red and blocks every later tag.
+FreeSynergy-Net/fs-kernel-rpc 0.6.0 fs-kernel-rights fs-kernel-service-shell
 FreeSynergy-Net/fs-modules-person 0.1.0 fs-person fs-person-service
 # The planning repository is named fs-module-planning now (the package names did not change). fs-rank is off this line (08.12.2026): main of the repository has no such crate any more
 # (it uses fs-lib-rank, own line below), so a next tag with fs-rank listed could not be packed. The fs-rank versions already in the index stay there.
