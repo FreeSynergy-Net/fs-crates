@@ -26,6 +26,8 @@ FreeSynergy-Net/fs-lib-appstream 0.1.0 fs-lib-appstream
 # reader (by first version, then what is needed first: events needs person-directory, interfaces >= 0.5.4 needs kernel-registry, >= 0.5.5 needs kernel-formats).
 # v0.4.0 to v0.5.3 (and most crates of v0.5.4 and v0.5.5) were entered under `source: FreeSynergy-Net/fs-interfaces`: the moved-tag check looks up the name of this line, so for
 # v0.4.0 to v0.5.3 it finds no record any more (nothing is entered twice: all their versions are in the index). v0.5.4 and v0.5.5 still have records under this name.
+# fs-kernel-decision (08.12.2026): from 0.6.2; fs-interfaces depends on it from then on, so its line stands before the interfaces line.
+FreeSynergy-Net/fs-kernel-interfaces 0.6.2 fs-kernel-decision
 FreeSynergy-Net/fs-kernel-interfaces 0.4.0 fs-interfaces fs-person-directory fs-module
 # fs-events (01.12.2026): `publish = ["freesynergy"]` only from 0.4.1 on (the tag v0.4.0 has `publish = false`, so it cannot be packed).
 FreeSynergy-Net/fs-kernel-interfaces 0.4.1 fs-events
