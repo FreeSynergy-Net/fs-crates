@@ -42,7 +42,8 @@ FreeSynergy-Net/fs-kernel-interfaces 0.6.3 fs-actor-kinds
 FreeSynergy-Net/fs-scene-transport-shm 0.1.0 fs-scene-transport-shm
 # The repository is named fs-kernel-rpc now (08.12.2026). v0.2.0 to v0.4.0 were entered under `source: FreeSynergy-Net/fs-rpc`: the moved-tag check looks up the name of this line,
 # so for those five tags it finds no record any more (nothing is entered twice: all their versions are in the index).
-FreeSynergy-Net/fs-kernel-rpc 0.2.0 fs-trusted-path fs-rpc fs-settings-rpc
+# fs-settings-rpc moved to fs-module-setting (09.12.2026, own line below), so a next tag of this repository does not carry it. Its versions already in the index stay.
+FreeSynergy-Net/fs-kernel-rpc 0.2.0 fs-trusted-path fs-rpc
 # New crates of fs-kernel-rpc, in no tag yet. A tag >= 0.5.0 MUST contain both, else the run is red and blocks every later tag of all repos: fs-kernel-providers is not on main of
 # fs-kernel-rpc yet (branch unreviewed/providers-table), so v0.5.0 is tagged only after it has landed there.
 FreeSynergy-Net/fs-kernel-rpc 0.5.0 fs-kernel-service-kit fs-kernel-providers
@@ -62,3 +63,6 @@ FreeSynergy-Net/fs-module-event 0.1.0 fs-event fs-event-service
 FreeSynergy-Net/fs-components 0.1.2 fs-components-words fs-components-mf2 fs-settings
 # fs-lib-rank (07.12.2026, RF-6): own repo, new crate name; it replaces fs-rank of the planning repository.
 FreeSynergy-Net/fs-lib-rank 0.1.0 fs-lib-rank
+
+# fs-module-setting (09.12.2026, release 5): fs-settings-rpc moved here from fs-kernel-rpc. fs-setting-service is not publishable (reads catalog/ outside its crate) and not listed.
+FreeSynergy-Net/fs-module-setting 0.7.0 fs-setting fs-settings-rpc
