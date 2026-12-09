@@ -73,5 +73,5 @@ FreeSynergy-Net/fs-lib-document 0.0.1 fs-document
 # fs-module-group (09.12.2026): the groups module; both crates have publish = ["freesynergy"], dependency order (fs-group first).
 FreeSynergy-Net/fs-module-group 0.1.0 fs-group fs-group-service
 
-# fs-module-capture (09.12.2026): lib 0.0.2 (CLI removed) and the service crate; both have publish = ["freesynergy"], lib first.
-FreeSynergy-Net/fs-module-capture 0.0.2 fs-module-capture fs-capture-service
+# fs-module-capture (09.12.2026): lib 0.0.2 (CLI removed); the service crate fs-capture-service is not listed (nothing depends on it).
+FreeSynergy-Net/fs-module-capture 0.0.2 fs-module-capture
