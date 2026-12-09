@@ -69,3 +69,6 @@ FreeSynergy-Net/fs-module-setting 0.7.0 fs-setting fs-settings-rpc
 
 # fs-lib-document (09.12.2026): the document model. fs-document-html (its path dependency lacks registry = "freesynergy") and fs-site (binary) stay out until fixed.
 FreeSynergy-Net/fs-lib-document 0.0.1 fs-document
+
+# fs-module-group (09.12.2026): the groups module; both crates have publish = ["freesynergy"], dependency order (fs-group first).
+FreeSynergy-Net/fs-module-group 0.1.0 fs-group fs-group-service
