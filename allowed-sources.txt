@@ -66,3 +66,6 @@ FreeSynergy-Net/fs-lib-rank 0.1.0 fs-lib-rank
 
 # fs-module-setting (09.12.2026, release 5): fs-settings-rpc moved here from fs-kernel-rpc. fs-setting-service is not publishable (reads catalog/ outside its crate) and not listed.
 FreeSynergy-Net/fs-module-setting 0.7.0 fs-setting fs-settings-rpc
+
+# fs-lib-document (09.12.2026): the document model and its HTML writer; fs-site is a program binary and stays out.
+FreeSynergy-Net/fs-lib-document 0.0.1 fs-document fs-document-html
