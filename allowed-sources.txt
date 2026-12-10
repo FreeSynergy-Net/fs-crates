@@ -75,3 +75,6 @@ FreeSynergy-Net/fs-module-group 0.1.0 fs-group fs-group-service
 
 # fs-module-capture (09.12.2026): lib 0.0.3 (xcap opt-in; 0.0.2 never entered the index); the service crate fs-capture-service is not listed (nothing depends on it).
 FreeSynergy-Net/fs-module-capture 0.0.3 fs-module-capture
+
+# fs-lib-group-nesting (10.12.2026): group nesting lib, std only; renamed from group-nesting; tag v0.0.1 is an old tag that was never released, so the first release is 0.0.2 (advisors 06+38).
+FreeSynergy-Net/fs-lib-group-nesting 0.0.2 fs-lib-group-nesting
