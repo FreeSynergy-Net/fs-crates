@@ -40,6 +40,8 @@ FreeSynergy-Net/fs-kernel-interfaces 0.5.5 fs-kernel-formats
 FreeSynergy-Net/fs-kernel-interfaces 0.6.3 fs-actor-kinds
 # fs-proposal-directory and fs-agreement-directory (10.12.2026): from 0.6.9; both depend only on fs-types (agreement also on proposal, so proposal first); nothing published depends on them.
 FreeSynergy-Net/fs-kernel-interfaces 0.6.9 fs-proposal-directory fs-agreement-directory
+# fs-kernel-signing and fs-kernel-catalogs (10.12.2026): publishable from 0.6.10; signing needs registry, catalogs needs signing, registry, formats (lines above) and the optional fs-interfaces; so signing first.
+FreeSynergy-Net/fs-kernel-interfaces 0.6.10 fs-kernel-signing fs-kernel-catalogs
 # the shared-memory transport of the scene contracts (07.12.2026), after the interfaces repository.
 FreeSynergy-Net/fs-scene-transport-shm 0.1.0 fs-scene-transport-shm
 # The repository is named fs-kernel-rpc now (08.12.2026). v0.2.0 to v0.4.0 were entered under `source: FreeSynergy-Net/fs-rpc`: the moved-tag check looks up the name of this line,
