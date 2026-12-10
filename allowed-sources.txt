@@ -75,3 +75,6 @@ FreeSynergy-Net/fs-module-group 0.1.0 fs-group fs-group-service
 
 # fs-module-capture (09.12.2026): lib 0.0.2 (CLI removed); the service crate fs-capture-service is not listed (nothing depends on it).
 FreeSynergy-Net/fs-module-capture 0.0.2 fs-module-capture
+
+# fs-lib-group-nesting (10.12.2026): group nesting modes lib, std only; renamed from group-nesting before the first release (advisor 06).
+FreeSynergy-Net/fs-lib-group-nesting 0.0.1 fs-lib-group-nesting
