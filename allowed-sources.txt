@@ -81,6 +81,9 @@ FreeSynergy-Net/fs-module-group 0.1.0 fs-group fs-group-service
 # fs-lib-group-nesting (10.12.2026): group nesting lib, std only; renamed from group-nesting; tag v0.0.1 is an old tag that was never released, so the first release is 0.0.2 (advisors 06+38).
 FreeSynergy-Net/fs-lib-group-nesting 0.0.2 fs-lib-group-nesting
 
+# fs-lib-a11y (10.12.2026): the read-only structure reader (AT-SPI adapter behind trait UiTree); publish = ["freesynergy"], first version 0.0.1.
+FreeSynergy-Net/fs-lib-a11y 0.0.1 fs-lib-a11y
+
 # fs-module-capture (10.12.2026): lib from 0.0.5 (0.0.3 is in the index; v0.0.4 is a dead tag that never entered: the floor skips it so a scan of it cannot go red); LAST in the file on purpose: nothing depends on it, so a red capture tag can never block another crate (advisors 06+38). The service crate fs-capture-service is not listed (nothing depends on it).
 FreeSynergy-Net/fs-module-capture 0.0.5 fs-module-capture
 # The opt-in feature xcap (xcap -> wayland-sys) cannot be built by the index gate; the publisher job semver-all-features semver-checks ALL features before the tag (K1: only this file names the skip; K3: the job must be green at the tag commit).
