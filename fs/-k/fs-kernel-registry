@@ -13,3 +13,4 @@
 {"name":"fs-kernel-registry","vers":"0.6.11","deps":[],"features":{},"cksum":"25605d5950bb2861f6388f0d382396abce90505a1280e07b10c2108f16cb45c8","yanked":false,"links":null}
 {"name":"fs-kernel-registry","vers":"0.6.12","deps":[],"features":{},"cksum":"933f3619eb290a7cb1371328432edda5bf2ad846fad4cbdf7f4c44b79c18e2f9","yanked":false,"links":null}
 {"name":"fs-kernel-registry","vers":"0.6.13","deps":[],"features":{},"cksum":"48945b50215db7dd4929a9ee93674417de5a6cd0b9e88700bd14644624840c99","yanked":false,"links":null}
+{"name":"fs-kernel-registry","vers":"0.6.14","deps":[],"features":{},"cksum":"0a23f5d7cff4a67b0eef1ae44624694972e77a8e5b47c9bce566b596ca0ec2df","yanked":false,"links":null}
