@@ -9,7 +9,7 @@
 # - `tool` (contents: read): builds fs-crate-index from the pinned fs-release, WITHOUT checkout of any source repo, WITHOUT cache; outputs its sha256.
 # - `package` (contents: read): runs the tool and builds the crates (foreign build code runs here, no write token here). Uploads only plan.txt and the .crate files.
 # - `enter` (contents: write): takes the tool from `tool`, checks it against the sha256 (red if it differs), enters the plan with a fixed toolchain, pushes.
-# Pin: every `uses:` of fs-release below is pinned BY HAND to the fs-release commit 75d96558f59120bd64f752a2d91952bf788032cd (it contains `crates/fs-crate-index` and `actions/semver-baseline`); change the pin only by a reviewed pull request.
+# Pin: every `uses:` of fs-release below is pinned BY HAND to the fs-release commit e4cafd764ca2c3080047769b5c635f9eb8a02e36 (it contains `crates/fs-crate-index` and `actions/semver-baseline`); change the pin only by a reviewed pull request.
 name: index
 on:
   schedule:
@@ -52,17 +52,17 @@ jobs:
       toolchain: ${{ steps.sum.outputs.toolchain }}
     steps:
       # no checkout: nothing of fs-crates or of a source repo is in this job; cache "false": the tool is never built from a cache that a package job could have written
-      - uses: FreeSynergy-Net/fs-tool-release/actions/setup-rust@75d96558f59120bd64f752a2d91952bf788032cd
+      - uses: FreeSynergy-Net/fs-tool-release/actions/setup-rust@e4cafd764ca2c3080047769b5c635f9eb8a02e36
         with:
           cache: "false"
       # builds fs-crate-index from the pinned checkout of this action (and fetches the pinned cargo-semver-checks, checked by sha256, not used here)
       - id: tools
-        uses: FreeSynergy-Net/fs-tool-release/actions/semver-baseline@75d96558f59120bd64f752a2d91952bf788032cd
+        uses: FreeSynergy-Net/fs-tool-release/actions/semver-baseline@e4cafd764ca2c3080047769b5c635f9eb8a02e36
       # the source gate (`fs-release check-sources`; `scan` needs it for source repos WITHOUT a tracked Cargo.lock): built --locked from the SAME pinned fs-release commit, here and never in `package`
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: FreeSynergy-Net/fs-tool-release
-          ref: 75d96558f59120bd64f752a2d91952bf788032cd
+          ref: e4cafd764ca2c3080047769b5c635f9eb8a02e36
           path: fs-release-src
           persist-credentials: false
       # built INSIDE fs-release-src: cargo reads `.cargo/config.toml` (registry `freesynergy`, needed by fs-blueprint) from the working directory, not from the manifest's directory
@@ -75,6 +75,9 @@ jobs:
           mkdir -p "$RUNNER_TEMP/tool"
           cp "${{ steps.tools.outputs.tool }}" "$RUNNER_TEMP/tool/fs-crate-index"
           cp "$RUNNER_TEMP/gate-target/release/fs-release" "$RUNNER_TEMP/tool/fs-release"
+          # the data a `semver-skip-package` line is judged by (the pinned checkout, never the checked source)
+          mkdir -p "$RUNNER_TEMP/tool/data"
+          cp fs-release-src/data/rename-stage2-map.toml fs-release-src/data/retired-crate-names.tsv "$RUNNER_TEMP/tool/data/"
           echo "gate-sha256=$(sha256sum "$RUNNER_TEMP/tool/fs-release" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
           echo "sha256=$(sha256sum "$RUNNER_TEMP/tool/fs-crate-index" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
           echo "toolchain=$RUSTUP_TOOLCHAIN" >> "$GITHUB_OUTPUT"
@@ -84,6 +87,8 @@ jobs:
           path: |
             ${{ runner.temp }}/tool/fs-crate-index
             ${{ runner.temp }}/tool/fs-release
+            ${{ runner.temp }}/tool/data/rename-stage2-map.toml
+            ${{ runner.temp }}/tool/data/retired-crate-names.tsv
           if-no-files-found: error
 
   package:
@@ -102,7 +107,7 @@ jobs:
           persist-credentials: false
           fetch-depth: 0
       # cache "false": foreign build code runs in this job, so its state must never be saved for a later run
-      - uses: FreeSynergy-Net/fs-tool-release/actions/setup-rust@75d96558f59120bd64f752a2d91952bf788032cd
+      - uses: FreeSynergy-Net/fs-tool-release/actions/setup-rust@e4cafd764ca2c3080047769b5c635f9eb8a02e36
         with:
           cache: "false"
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
@@ -122,7 +127,7 @@ jobs:
           chmod +x "$RUNNER_TEMP/tool/fs-crate-index" "$RUNNER_TEMP/tool/fs-release"
       # ONE implementation of the semver gate and ONE place of the pinned cargo-semver-checks: the action (with `tool` it only installs cargo-semver-checks, it builds nothing)
       - id: tools
-        uses: FreeSynergy-Net/fs-tool-release/actions/semver-baseline@75d96558f59120bd64f752a2d91952bf788032cd
+        uses: FreeSynergy-Net/fs-tool-release/actions/semver-baseline@e4cafd764ca2c3080047769b5c635f9eb8a02e36
         with:
           tool: ${{ runner.temp }}/tool/fs-crate-index
       # reads the allow list, `git ls-remote --tags` of every repo on it, checks (annotated tag, tag commit on main of the source repo, tag = package version,
@@ -138,7 +143,7 @@ jobs:
           set -euo pipefail
           rc=0
           "$RUNNER_TEMP/tool/fs-crate-index" scan --allow allowed-sources.txt --registry-dir . --work-dir "$RUNNER_TEMP/work" --out "$RUNNER_TEMP/out" \
-            --semver-checks "${{ steps.tools.outputs.semver-checks }}" --sources-gate "$RUNNER_TEMP/tool/fs-release" --ci-gate check | tee "$RUNNER_TEMP/scan.log" || rc=$?
+            --semver-checks "${{ steps.tools.outputs.semver-checks }}" --sources-gate "$RUNNER_TEMP/tool/fs-release" --ci-gate check --tool-data "$RUNNER_TEMP/tool/data" | tee "$RUNNER_TEMP/scan.log" || rc=$?
           grep '^entries=' "$RUNNER_TEMP/scan.log" >> "$GITHUB_OUTPUT" || true
           { echo "### index scan: CI gate at the tag commit"; grep '^note \(CI green\|SKIPPED\)' "$RUNNER_TEMP/scan.log" || echo "(no tag looked at)"; } >> "$GITHUB_STEP_SUMMARY"
           exit "$rc"
@@ -164,7 +169,7 @@ jobs:
       contents: write
     steps:
       # the toolchain first and fixed (RUSTUP_TOOLCHAIN in the environment beats a rust-toolchain.toml inside a .crate: `cargo metadata` runs in the unpacked .crate)
-      - uses: FreeSynergy-Net/fs-tool-release/actions/setup-rust@75d96558f59120bd64f752a2d91952bf788032cd
+      - uses: FreeSynergy-Net/fs-tool-release/actions/setup-rust@e4cafd764ca2c3080047769b5c635f9eb8a02e36
         with:
           cache: "false"
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
