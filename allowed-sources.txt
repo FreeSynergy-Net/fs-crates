@@ -47,6 +47,16 @@ FreeSynergy-Net/fs-kernel-interfaces 0.6.3 fs-actor-kinds
 FreeSynergy-Net/fs-kernel-interfaces 0.6.9 fs-proposal-directory fs-agreement-directory
 # fs-kernel-signing and fs-kernel-catalogs (10.12.2026): publishable from 0.6.10; signing needs registry, catalogs needs signing, registry, formats (lines above) and the optional fs-interfaces; so signing first.
 FreeSynergy-Net/fs-kernel-interfaces 0.6.10 fs-kernel-signing fs-kernel-catalogs
+# fs-kernel-interfaces 0.7.0 (R-1 rename stage 2, 15.12.2026): the new crate names of the 0.7.0 line (the old names stay on the lines above as pointer crates, generated in crates/pointers/*).
+FreeSynergy-Net/fs-kernel-interfaces 0.7.0 fs-kernel-actor-kinds fs-kernel-agreement-directory fs-kernel-events fs-kernel-fixture-kit fs-kernel-group-directory fs-kernel-interfaces fs-kernel-module fs-kernel-person-directory fs-kernel-proposal-directory
+semver-skip-package fs-actor-kinds checked-in=FreeSynergy-Net/fs-kernel-interfaces/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
+semver-skip-package fs-agreement-directory checked-in=FreeSynergy-Net/fs-kernel-interfaces/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
+semver-skip-package fs-events checked-in=FreeSynergy-Net/fs-kernel-interfaces/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
+semver-skip-package fs-group-directory checked-in=FreeSynergy-Net/fs-kernel-interfaces/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
+semver-skip-package fs-interfaces checked-in=FreeSynergy-Net/fs-kernel-interfaces/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
+semver-skip-package fs-module checked-in=FreeSynergy-Net/fs-kernel-interfaces/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
+semver-skip-package fs-person-directory checked-in=FreeSynergy-Net/fs-kernel-interfaces/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
+semver-skip-package fs-proposal-directory checked-in=FreeSynergy-Net/fs-kernel-interfaces/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
 # the shared-memory transport of the scene contracts (07.12.2026), after the interfaces repository.
 FreeSynergy-Net/fs-scene-transport-shm 0.1.0 fs-scene-transport-shm
 # The repository is named fs-kernel-rpc now (08.12.2026). v0.2.0 to v0.4.0 were entered under `source: FreeSynergy-Net/fs-rpc`: the moved-tag check looks up the name of this line,
