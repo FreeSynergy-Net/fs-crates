@@ -1,0 +1,1 @@
+{"name":"fs-components-commands","vers":"0.8.1","deps":[{"name":"fs-types","req":"^0.1.7","features":[],"optional":false,"default_features":true,"target":null,"kind":"normal","registry":null,"package":null}],"features":{},"cksum":"3fa29405e3e26648589dbc20f62e4f4d01e3dcdf68753a7026f22356e13611b5","yanked":false,"links":null}
