@@ -51,8 +51,8 @@ FreeSynergy-Net/fs-kernel-interfaces 0.6.10 fs-kernel-signing fs-kernel-catalogs
 FreeSynergy-Net/fs-kernel-interfaces 0.7.0 fs-kernel-actor-kinds fs-kernel-agreement-directory fs-kernel-events fs-kernel-fixture-kit fs-kernel-group-directory fs-kernel-interfaces fs-kernel-module fs-kernel-person-directory fs-kernel-proposal-directory
 # fs-kernel-interfaces 0.7.1 (15.12.2026): three NEW publishable crates, first registry version 0.7.1 (packages after the crates they depend on: decision, registry, catalogs, fixture-kit are on the lines above). Part A+B only; the contract crates and the gantt part follow in 0.7.2.
 FreeSynergy-Net/fs-kernel-interfaces 0.7.1 fs-kernel-storage fs-kernel-license fs-kernel-os
-# fs-kernel-interfaces 0.7.2 (15.12.2026): two NEW publishable crates, first registry versions, risk before guard (guard depends on risk).
-FreeSynergy-Net/fs-kernel-interfaces 0.7.2 fs-kernel-risk fs-kernel-guard
+# fs-kernel-interfaces 0.7.2 (15.12.2026): two NEW publishable crates, first registry versions, risk before guard (guard depends on risk); the weather-source contract crate (WX-1) follows.
+FreeSynergy-Net/fs-kernel-interfaces 0.7.2 fs-kernel-risk fs-kernel-guard fs-kernel-weather-source
 FreeSynergy-Net/fs-lib-delivery 0.0.1 fs-delivery
 # fs-signing-openpgp 0.2.0 and fs-catalog-appstream 0.2.0 (15.12.2026): first registry versions, working versions, only lightly tested; they depend on fs-kernel-signing, fs-kernel-catalogs and fs-kernel-registry 0.7.x (lines above), so they come after them.
 FreeSynergy-Net/fs-signing-openpgp 0.2.0 fs-signing-openpgp
