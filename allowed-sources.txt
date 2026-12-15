@@ -54,6 +54,8 @@ FreeSynergy-Net/fs-kernel-interfaces 0.7.1 fs-kernel-storage fs-kernel-license f
 FreeSynergy-Net/fs-lib-delivery 0.0.1 fs-delivery
 # fs-lib-geo 0.0.1 (15.12.2026): first registry version, registry-only dependencies; working version, only lightly tested.
 FreeSynergy-Net/fs-lib-geo 0.0.1 fs-geo
+# fs-lib-tiles 0.0.1 (15.12.2026): first registry version, four crates in dependency order, registry dependencies only (fs-delivery, fs-geo); working version, only lightly tested.
+FreeSynergy-Net/fs-lib-tiles 0.0.1 fs-tiles fs-tiles-pmtiles fs-tiles-cache fs-tiles-region
 semver-skip-package fs-actor-kinds checked-in=FreeSynergy-Net/fs-kernel-interfaces/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
 semver-skip-package fs-agreement-directory checked-in=FreeSynergy-Net/fs-kernel-interfaces/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
 semver-skip-package fs-events checked-in=FreeSynergy-Net/fs-kernel-interfaces/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
