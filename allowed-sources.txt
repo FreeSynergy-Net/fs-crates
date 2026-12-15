@@ -115,6 +115,8 @@ FreeSynergy-Net/fs-module-recipe 0.0.1 fs-recipe-module fs-recipe-service
 FreeSynergy-Net/fs-module-survey 0.0.1 fs-module-survey
 # fs-module-drawing 0.0.1 (15.12.2026): first registry version, crates in dependency order; working version, only lightly tested.
 FreeSynergy-Net/fs-module-drawing 0.0.1 fs-drawing-module fs-drawing-store
+# fs-module-map 0.0.1 (15.12.2026): first registry version, three crates in dependency order (fs-map-service is publish = false); dependencies fs-tiles, fs-geo, fs-delivery from the registry; working version, only lightly tested.
+FreeSynergy-Net/fs-module-map 0.0.1 fs-map-module fs-map-store fs-map-ows
 
 # fs-lib-a11y (10.12.2026): the read-only structure reader (AT-SPI adapter behind trait UiTree); publish = ["freesynergy"], first version 0.0.1 (tag v0.0.1 on e2aef67f).
 FreeSynergy-Net/fs-lib-a11y 0.0.1 fs-lib-a11y
