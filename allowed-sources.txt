@@ -107,6 +107,10 @@ FreeSynergy-Net/fs-module-movie 0.0.1 fs-movie-module fs-movie-service
 
 # fs-lib-group-nesting (10.12.2026): group nesting lib, std only; renamed from group-nesting; tag v0.0.1 is an old tag that was never released, so the first release is 0.0.2 (advisors 06+38).
 FreeSynergy-Net/fs-lib-group-nesting 0.0.2 fs-lib-group-nesting
+# fs-module-document, fs-module-recipe, fs-module-survey 0.0.1 (15.12.2026): first registry versions, crates in dependency order; working versions, only lightly tested.
+FreeSynergy-Net/fs-module-document 0.0.1 fs-document-module fs-document-store fs-document-service
+FreeSynergy-Net/fs-module-recipe 0.0.1 fs-recipe-module fs-recipe-service
+FreeSynergy-Net/fs-module-survey 0.0.1 fs-module-survey
 
 # fs-lib-a11y (10.12.2026): the read-only structure reader (AT-SPI adapter behind trait UiTree); publish = ["freesynergy"], first version 0.0.1 (tag v0.0.1 on e2aef67f).
 FreeSynergy-Net/fs-lib-a11y 0.0.1 fs-lib-a11y
