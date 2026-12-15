@@ -22,6 +22,8 @@ FreeSynergy-Net/fs-tally 0.1.0 fs-tally
 FreeSynergy-Net/fs-lib-signature 0.1.0 fs-lib-signature
 FreeSynergy-Net/fs-lib-tuf 0.1.0 fs-lib-tuf
 FreeSynergy-Net/fs-lib-appstream 0.1.0 fs-lib-appstream
+FreeSynergy-Net/fs-signing-openpgp 0.2.0 fs-signing-openpgp
+FreeSynergy-Net/fs-catalog-appstream 0.2.0 fs-catalog-appstream
 # The interfaces repository: ONE repo name on ALL its lines, the canonical fs-kernel-interfaces (08.12.2026).
 # Two names are two scan units of one tag: the second one needs the staged registry of the first, and under it cargo does not find the crates it packages together (that turned the index
 # red). One name ends that for this repository. The limit of the tool itself stays: a tag whose crates depend on each other AND on a crate of ANOTHER tag of the same run is still red,
