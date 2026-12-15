@@ -51,6 +51,8 @@ FreeSynergy-Net/fs-kernel-interfaces 0.6.10 fs-kernel-signing fs-kernel-catalogs
 FreeSynergy-Net/fs-kernel-interfaces 0.7.0 fs-kernel-actor-kinds fs-kernel-agreement-directory fs-kernel-events fs-kernel-fixture-kit fs-kernel-group-directory fs-kernel-interfaces fs-kernel-module fs-kernel-person-directory fs-kernel-proposal-directory
 # fs-kernel-interfaces 0.7.1 (15.12.2026): three NEW publishable crates, first registry version 0.7.1 (packages after the crates they depend on: decision, registry, catalogs, fixture-kit are on the lines above). Part A+B only; the contract crates and the gantt part follow in 0.7.2.
 FreeSynergy-Net/fs-kernel-interfaces 0.7.1 fs-kernel-storage fs-kernel-license fs-kernel-os
+# fs-kernel-interfaces 0.7.2 (15.12.2026): two NEW publishable crates, first registry versions, risk before guard (guard depends on risk).
+FreeSynergy-Net/fs-kernel-interfaces 0.7.2 fs-kernel-risk fs-kernel-guard
 FreeSynergy-Net/fs-lib-delivery 0.0.1 fs-delivery
 # fs-lib-geo 0.0.1 (15.12.2026): first registry version, registry-only dependencies; working version, only lightly tested.
 FreeSynergy-Net/fs-lib-geo 0.0.1 fs-geo
@@ -66,6 +68,8 @@ semver-skip-package fs-interfaces checked-in=FreeSynergy-Net/fs-kernel-interface
 semver-skip-package fs-module checked-in=FreeSynergy-Net/fs-kernel-interfaces/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
 semver-skip-package fs-person-directory checked-in=FreeSynergy-Net/fs-kernel-interfaces/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
 semver-skip-package fs-proposal-directory checked-in=FreeSynergy-Net/fs-kernel-interfaces/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
+# 0.7.2 only (3d row 16.12.): removed once v0.7.2 is indexed, the next baseline has the re-export.
+semver-skip-package fs-kernel-mcp checked-in=FreeSynergy-Net/fs-kernel-interfaces/semver/semver RiskClass and Mark are pub use re-exports from the new leaf fs-kernel-risk; cargo-semver-checks does not follow a cross-crate re-export; old paths proven by the fs-mcp tests; removed once v0.7.2 is indexed (the next baseline has the re-export)
 # the shared-memory transport of the scene contracts (07.12.2026), after the interfaces repository.
 FreeSynergy-Net/fs-scene-transport-shm 0.1.0 fs-scene-transport-shm
 # The repository is named fs-kernel-rpc now (08.12.2026). v0.2.0 to v0.4.0 were entered under `source: FreeSynergy-Net/fs-rpc`: the moved-tag check looks up the name of this line,
