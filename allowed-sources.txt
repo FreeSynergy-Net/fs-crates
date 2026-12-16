@@ -133,3 +133,5 @@ FreeSynergy-Net/fs-lib-a11y 0.0.1 fs-lib-a11y
 FreeSynergy-Net/fs-module-capture 0.0.5 fs-module-capture
 # The opt-in feature xcap (xcap -> wayland-sys) cannot be built by the index gate; the publisher job semver-all-features semver-checks ALL features before the tag (K1: only this file names the skip; K3: the job must be green at the tag commit).
 semver-skip fs-module-capture xcap checked-in=FreeSynergy-Net/fs-module-capture/check/semver-all-features xcap needs wayland-sys, checked with all features in the publisher CI
+# fs-module-decision 0.0.2 (16.12.2026): first registry version (library crate); working version, only lightly tested.
+FreeSynergy-Net/fs-module-decision 0.0.2 fs-module-decision
