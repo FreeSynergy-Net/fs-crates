@@ -96,6 +96,8 @@ FreeSynergy-Net/fs-module-event 0.1.0 fs-event fs-event-service
 # `fs-settings` depends on fs-types + fs-conformance (registry `freesynergy`, 0.1.0) and on words (same line, before it; mf2 only as dev-dependency, which the ring order keeps before it anyway); the rest of the repo depends on Blinc (git) and stays out.
 # fs-components -> fs-kernel-components (15.12.2026, advisor review): the old repo name line "FreeSynergy-Net/fs-components 0.1.2 fs-components-words fs-components-mf2 fs-settings" is RETIRED (0.8.0 was served through it). Only Blinc-free crates; every other crate of the repo is publish = false (Blinc closure).
 FreeSynergy-Net/fs-kernel-components 0.8.1 fs-components-words fs-components-mf2 fs-components-contract fs-components-catalog fs-components-commands fs-components-editor fs-settings fs-notification
+# fs-kernel-components crate (std only, 16.12.2026): first version 0.10.0; it does not exist in v0.8.1 to v0.9.1, so it has its own line (a member of the line above would make the scan of old tags fail)
+FreeSynergy-Net/fs-kernel-components 0.10.0 fs-kernel-components
 # fs-lib-rank (07.12.2026, RF-6): own repo, new crate name; it replaces fs-rank of the planning repository.
 FreeSynergy-Net/fs-lib-rank 0.1.0 fs-lib-rank
 
