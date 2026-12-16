@@ -1,1 +1,2 @@
 {"name":"fs-components-contract","vers":"0.8.1","deps":[],"features":{},"cksum":"ce49360826e88dcbe17041de7260e4efe786ac7bd28ea33f3d9af861af58520a","yanked":false,"links":null}
+{"name":"fs-components-contract","vers":"0.9.0","deps":[{"name":"toml","req":"^0.8","features":["parse"],"optional":false,"default_features":false,"target":null,"kind":"normal","registry":"https://github.com/rust-lang/crates.io-index","package":null}],"features":{},"cksum":"2bef084fca59b43211a70e170542b4adc3bded7ddb45e0e9d4121ed374eef270","yanked":false,"links":null}
