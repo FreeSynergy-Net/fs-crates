@@ -110,7 +110,8 @@ FreeSynergy-Net/fs-lib-document 0.0.1 fs-document
 # fs-module-group (09.12.2026): the groups module; both crates have publish = ["freesynergy"], dependency order (fs-group first).
 FreeSynergy-Net/fs-module-group 0.1.0 fs-group fs-group-service
 # fs-module-movie 0.0.1 (15.12.2026): first registry version, two crates in dependency order; working version, only lightly tested.
-FreeSynergy-Net/fs-module-movie 0.0.1 fs-movie-module fs-movie-service
+# The service crate fs-movie-service is publish = false (b9 ruling 15.12.2026: its include_str of ../../catalog cannot be packaged); only the module crate is published (as for document and recipe).
+FreeSynergy-Net/fs-module-movie 0.0.1 fs-movie-module
 # fs-module-picture 0.0.1 (15.12.2026): first registry version, crates in dependency order; working version, only lightly tested.
 FreeSynergy-Net/fs-module-picture 0.0.1 fs-picture-module fs-picture-store
 
