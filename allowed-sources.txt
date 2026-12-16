@@ -115,8 +115,8 @@ FreeSynergy-Net/fs-module-picture 0.0.1 fs-picture-module fs-picture-store
 # fs-lib-group-nesting (10.12.2026): group nesting lib, std only; renamed from group-nesting; tag v0.0.1 is an old tag that was never released, so the first release is 0.0.2 (advisors 06+38).
 FreeSynergy-Net/fs-lib-group-nesting 0.0.2 fs-lib-group-nesting
 # fs-module-document, fs-module-recipe, fs-module-survey 0.0.1 (15.12.2026): first registry versions, crates in dependency order; working versions, only lightly tested.
-FreeSynergy-Net/fs-module-document 0.0.1 fs-document-module fs-document-store fs-document-service
-FreeSynergy-Net/fs-module-recipe 0.0.1 fs-recipe-module fs-recipe-service
+FreeSynergy-Net/fs-module-document 0.0.1 fs-document-module fs-document-store
+FreeSynergy-Net/fs-module-recipe 0.0.1 fs-recipe-module
 FreeSynergy-Net/fs-module-survey 0.0.1 fs-module-survey
 # fs-module-drawing 0.0.1 (15.12.2026): first registry version, crates in dependency order; working version, only lightly tested.
 FreeSynergy-Net/fs-module-drawing 0.0.1 fs-drawing-module fs-drawing-store
