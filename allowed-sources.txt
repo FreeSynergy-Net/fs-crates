@@ -3,6 +3,7 @@
 # Only tags >= the first version are taken (older tags are never entered later). Change this file ONLY by a reviewed pull request (CODEOWNERS).
 # fs-kernel-types (R-1 rename stage 2, 14.12.2026): the new crate names and the three generated POINTER crates of the old names (workspace members crates/pointers/*; the semver gate does not follow `pub use`, so each pointer has a semver-skip-package line, judged by the floors F1-F3 of docs/crate-index.md in fs-tool-release; the lines go at R-7).
 FreeSynergy-Net/fs-kernel-types 0.1.11 fs-kernel-types fs-kernel-types-conformance fs-kernel-types-records fs-types fs-records fs-conformance
+FreeSynergy-Net/fs-kernel-types 0.1.19 fs-kernel-types-time-zone
 semver-skip-package fs-types checked-in=FreeSynergy-Net/fs-kernel-types/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
 semver-skip-package fs-records checked-in=FreeSynergy-Net/fs-kernel-types/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
 semver-skip-package fs-conformance checked-in=FreeSynergy-Net/fs-kernel-types/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
