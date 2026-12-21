@@ -129,8 +129,8 @@ FreeSynergy-Net/fs-module-map 0.0.1 fs-map-module fs-map-store fs-map-ows
 # fs-lib-a11y (10.12.2026): the read-only structure reader (AT-SPI adapter behind trait UiTree); publish = ["freesynergy"], first version 0.0.1 (tag v0.0.1 on e2aef67f).
 FreeSynergy-Net/fs-lib-a11y 0.0.1 fs-lib-a11y
 
-# fs-module-capture (10.12.2026): lib from 0.0.5 (0.0.3 is in the index; v0.0.4 is a dead tag that never entered: the floor skips it so a scan of it cannot go red); LAST in the file on purpose: nothing depends on it, so a red capture tag can never block another crate (advisors 06+38). The service crate fs-capture-service is not listed (nothing depends on it).
-FreeSynergy-Net/fs-module-capture 0.0.5 fs-module-capture
+# fs-module-capture (10.12.2026): lib from 0.0.5 (0.0.3 is in the index; v0.0.4 is a dead tag that never entered: the floor skips it so a scan of it cannot go red); LAST in the file on purpose: nothing depends on it, so a red capture tag can never block another crate (advisors 06+38). The service crate fs-capture-service is not listed (nothing depends on it). Floor 0.0.5 -> 0.0.8 (21.12.2026): v0.0.7 is a lightweight tag and stays dead; same precedent as v0.0.4 and fs-kernel-decision 0.6.3.
+FreeSynergy-Net/fs-module-capture 0.0.8 fs-module-capture
 # The opt-in feature xcap (xcap -> wayland-sys) cannot be built by the index gate; the publisher job semver-all-features semver-checks ALL features before the tag (K1: only this file names the skip; K3: the job must be green at the tag commit).
 semver-skip fs-module-capture xcap checked-in=FreeSynergy-Net/fs-module-capture/check/semver-all-features xcap needs wayland-sys, checked with all features in the publisher CI
 # fs-module-decision 0.0.2 (16.12.2026): first registry version (library crate); working version, only lightly tested.
