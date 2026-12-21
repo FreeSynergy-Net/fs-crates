@@ -83,6 +83,8 @@ FreeSynergy-Net/fs-kernel-rpc 0.2.0 fs-trusted-path fs-rpc
 FreeSynergy-Net/fs-kernel-rpc 0.5.0 fs-kernel-service-kit fs-kernel-providers
 # New crates of fs-kernel-rpc from 0.6.0 (08.12.2026). A tag >= 0.6.0 MUST contain both, else the run is red and blocks every later tag.
 FreeSynergy-Net/fs-kernel-rpc 0.6.0 fs-kernel-rights fs-kernel-service-shell
+# New crate of fs-kernel-rpc from 0.9.3 (21.12.2026, object layer 1b): fs-record-words (the shared record words; depends only on fs-types and fs-kernel-interfaces). A tag >= 0.9.3 MUST contain it.
+FreeSynergy-Net/fs-kernel-rpc 0.9.3 fs-record-words
 FreeSynergy-Net/fs-modules-person 0.7.0 fs-person-ai
 FreeSynergy-Net/fs-modules-person 0.1.0 fs-person fs-person-service
 # The planning repository is named fs-module-planning now (the package names did not change). fs-rank is off this line (08.12.2026): main of the repository has no such crate any more
