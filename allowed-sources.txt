@@ -92,8 +92,9 @@ FreeSynergy-Net/fs-kernel-rpc 0.6.0 fs-kernel-rights fs-kernel-service-shell
 FreeSynergy-Net/fs-kernel-rpc 0.9.3 fs-record-words
 # New repository fs-kernel-object-host (22.12.2026, object layer 1b S3): the one host that serves the kinds a module ships as a sheet. A tag >= 0.1.0 MUST contain the crate.
 FreeSynergy-Net/fs-kernel-object-host 0.1.0 fs-object-host
-FreeSynergy-Net/fs-modules-person 0.7.0 fs-person-ai
-FreeSynergy-Net/fs-modules-person 0.1.0 fs-person fs-person-service
+# The repository was renamed fs-modules-person -> fs-module-person: ONE repo name on the lines (22.12.2026, for v0.8.0, the first tag under the new name; v0.1.0 to v0.7.2 were entered under the old name, the moved-tag check enters nothing twice).
+FreeSynergy-Net/fs-module-person 0.7.0 fs-person-ai
+FreeSynergy-Net/fs-module-person 0.1.0 fs-person fs-person-service
 # The planning repository is named fs-module-planning now (the package names did not change). fs-rank is off this line (08.12.2026): main of the repository has no such crate any more
 # (it uses fs-lib-rank, own line below), so a next tag with fs-rank listed could not be packed. The fs-rank versions already in the index stay there.
 # v0.1.0 to v0.3.2 were entered under `source: FreeSynergy-Net/fs-modules-planning`: the moved-tag check looks up the name of this line, so for those ten tags it finds no record
