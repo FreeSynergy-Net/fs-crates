@@ -65,6 +65,8 @@ FreeSynergy-Net/fs-catalog-appstream 0.2.0 fs-catalog-appstream
 FreeSynergy-Net/fs-lib-geo 0.0.1 fs-geo
 # fs-lib-tiles 0.0.1 (15.12.2026): first registry version, four crates in dependency order, registry dependencies only (fs-delivery, fs-geo); working version, only lightly tested.
 FreeSynergy-Net/fs-lib-tiles 0.0.1 fs-tiles fs-tiles-pmtiles fs-tiles-cache fs-tiles-region
+# fs-tiles-cut (22.12.2026): new member of fs-lib-tiles, first registry version 0.0.2; depends on fs-tiles (registry) and the foreign crates geo + mvt (crates.io); working version, only lightly tested.
+FreeSynergy-Net/fs-lib-tiles 0.0.2 fs-tiles-cut
 # fs-lib-storage-local 0.1.0 (15.12.2026): first registry version, registry dependency fs-kernel-storage 0.7.1; working version, only lightly tested.
 FreeSynergy-Net/fs-lib-storage-local 0.1.0 fs-lib-storage-local
 semver-skip-package fs-actor-kinds checked-in=FreeSynergy-Net/fs-kernel-interfaces/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
