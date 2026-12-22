@@ -152,3 +152,5 @@ FreeSynergy-Net/fs-module-decision 0.0.2 fs-module-decision
 FreeSynergy-Net/fs-lib-scene-bevy 0.1.0 fs-lib-scene-bevy
 # fs-lib-system-program 0.1.0 (23.12.2026): first registry version (start a system program with a fixed environment, hand it a private file); working version, only lightly tested, the open cards of its CHECKLIST are known limits.
 FreeSynergy-Net/fs-lib-system-program 0.1.0 fs-lib-system-program
+# fs-lib-package-command 0.3.0 (23.12.2026): first registry version (what a package command of the os contract means and the rules around it), on the 0.8 contracts; working version, only lightly tested.
+FreeSynergy-Net/fs-lib-package-command 0.3.0 fs-lib-package-command
