@@ -94,8 +94,14 @@ FreeSynergy-Net/fs-modules-person 0.1.0 fs-person fs-person-service
 # (it uses fs-lib-rank, own line below), so a next tag with fs-rank listed could not be packed. The fs-rank versions already in the index stay there.
 # v0.1.0 to v0.3.2 were entered under `source: FreeSynergy-Net/fs-modules-planning`: the moved-tag check looks up the name of this line, so for those ten tags it finds no record
 # any more (nothing is entered twice: all their versions are in the index).
-FreeSynergy-Net/fs-module-planning 0.1.0 fs-tasks-core fs-tasks-sample fs-modules-planning-client fs-modules-planning
-FreeSynergy-Net/fs-module-event 0.1.0 fs-event fs-event-service
+FreeSynergy-Net/fs-module-planning 0.7.3 fs-module-planning-tasks-core fs-module-planning-tasks-sample fs-module-planning-client fs-module-planning fs-tasks-core fs-tasks-sample fs-modules-planning-client fs-modules-planning
+semver-skip-package fs-tasks-core checked-in=FreeSynergy-Net/fs-module-planning/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
+semver-skip-package fs-tasks-sample checked-in=FreeSynergy-Net/fs-module-planning/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
+semver-skip-package fs-modules-planning-client checked-in=FreeSynergy-Net/fs-module-planning/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
+semver-skip-package fs-modules-planning checked-in=FreeSynergy-Net/fs-module-planning/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
+FreeSynergy-Net/fs-module-event 0.5.2 fs-module-event fs-module-event-service fs-event fs-event-service
+semver-skip-package fs-event checked-in=FreeSynergy-Net/fs-module-event/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
+semver-skip-package fs-event-service checked-in=FreeSynergy-Net/fs-module-event/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
 # fs-modules-event, fs-modules-settings, fs-components-words, fs-components-mf2: no repo of this name in FreeSynergy-Net; words, mf2 and `fs-settings` are crates INSIDE the repo FreeSynergy-Net/fs-components (card for step 5)
 # fs-components (W1 step 5): only the crates WITHOUT Blinc and without a git dependency; ring order after fs-types: words -> mf2 -> settings.
 # FIRST VERSION 0.1.2 (01.12.2026): v0.1.0 and v0.1.1 are tags of the repo but 0.1.1 cannot be packed (no `publish = ["freesynergy"]` in words, mf2, fs-settings, index run 46664472510); 0.1.2 has the field (fs-components main, branch w1-publish-0-1-2, CI-probe run 46666804872 with rustc 1.99.1: cargo package of all three rc=0), so no old tag is pulled.
