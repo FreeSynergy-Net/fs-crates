@@ -55,6 +55,8 @@ FreeSynergy-Net/fs-kernel-interfaces 0.7.0 fs-kernel-actor-kinds fs-kernel-agree
 FreeSynergy-Net/fs-kernel-interfaces 0.7.1 fs-kernel-storage fs-kernel-license fs-kernel-os
 # fs-kernel-interfaces 0.7.2 (15.12.2026): two NEW publishable crates, first registry versions, risk before guard (guard depends on risk); the weather-source contract crate (WX-1) follows.
 FreeSynergy-Net/fs-kernel-interfaces 0.7.2 fs-kernel-risk fs-kernel-guard fs-kernel-weather-source
+# fs-kernel-interfaces 0.8.3 (22.12.2026): ONE NEW publishable crate, fs-kernel-connection (CONTRACT-connection.md section 2), first registry version 0.8.3; fs-kernel-events 0.8.3 depends on it, so it enters before the events crate.
+FreeSynergy-Net/fs-kernel-interfaces 0.8.3 fs-kernel-connection
 FreeSynergy-Net/fs-lib-delivery 0.0.1 fs-delivery
 # fs-signing-openpgp 0.2.0 and fs-catalog-appstream 0.2.0 (15.12.2026): first registry versions, working versions, only lightly tested; they depend on fs-kernel-signing, fs-kernel-catalogs and fs-kernel-registry 0.7.x (lines above), so they come after them.
 FreeSynergy-Net/fs-signing-openpgp 0.2.0 fs-signing-openpgp
