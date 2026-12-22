@@ -153,4 +153,4 @@ FreeSynergy-Net/fs-lib-scene-bevy 0.1.0 fs-lib-scene-bevy
 # fs-lib-system-program 0.1.0 (23.12.2026): first registry version (start a system program with a fixed environment, hand it a private file); working version, only lightly tested, the open cards of its CHECKLIST are known limits.
 FreeSynergy-Net/fs-lib-system-program 0.1.0 fs-lib-system-program
 # fs-module-message 0.1.0 (23.12.2026): first registry version of the message module and its contract crate (the guard module builds on the contract); working version, only lightly tested, the known limits are in its CHANGELOG (guard-switch cards K1 to K3).
-FreeSynergy-Net/fs-module-message 0.1.0 fs-message fs-module-message-contract
+FreeSynergy-Net/fs-module-message 0.1.0 fs-module-message-contract fs-message
