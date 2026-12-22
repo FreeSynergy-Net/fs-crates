@@ -160,3 +160,5 @@ FreeSynergy-Net/fs-lib-system-program 0.1.0 fs-lib-system-program
 FreeSynergy-Net/fs-lib-package-command 0.3.0 fs-lib-package-command
 # fs-module-message 0.1.0 (23.12.2026): first registry version of the message module and its contract crate (the guard module builds on the contract); working version, only lightly tested, the known limits are in its CHANGELOG (guard-switch cards K1 to K3).
 FreeSynergy-Net/fs-module-message 0.1.0 fs-module-message-contract fs-message
+# fs-connection-mcp 0.0.1 (22.12.2026): first registry version of the MCP bridge crate; registry dependencies only (fs-rpc 0.14.4, fs-kernel-interfaces 0.8.5); working version, only lightly tested.
+FreeSynergy-Net/fs-connection-mcp 0.0.1 fs-connection-mcp
