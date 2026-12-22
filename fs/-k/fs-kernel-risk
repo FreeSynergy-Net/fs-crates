@@ -18,3 +18,4 @@
 {"name":"fs-kernel-risk","vers":"0.8.0","deps":[],"features":{},"cksum":"3fdfe38aa5b8fbd92c5d47d1648d19c6f6a33f90b6f845beed42e076cd268741","yanked":false,"links":null}
 {"name":"fs-kernel-risk","vers":"0.8.1","deps":[],"features":{},"cksum":"097c0cfd03cc6ead28676ddb4f47d9e31afe1960686dc4c94d980afff242bb3b","yanked":false,"links":null}
 {"name":"fs-kernel-risk","vers":"0.8.2","deps":[],"features":{},"cksum":"55db82dd635929149d5bd3fdb72022ca2eb72dbd4fc91c08a71a2bebc40a7c65","yanked":false,"links":null}
+{"name":"fs-kernel-risk","vers":"0.8.3","deps":[],"features":{},"cksum":"8dc8809dadc9cd3a5d8388b71e4139b9abcb662dd04f204fc6a39a69514ece1c","yanked":false,"links":null}
