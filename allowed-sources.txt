@@ -150,3 +150,5 @@ semver-skip fs-module-capture xcap checked-in=FreeSynergy-Net/fs-module-capture/
 FreeSynergy-Net/fs-module-decision 0.0.2 fs-module-decision
 # fs-lib-scene-bevy 0.1.0 (22.12.2026): the Bevy wrapper behind the scene contracts, first registry version; working version, only lightly tested (landed on main cb56042, rows of both advisors).
 FreeSynergy-Net/fs-lib-scene-bevy 0.1.0 fs-lib-scene-bevy
+# fs-lib-system-program 0.1.0 (23.12.2026): first registry version (start a system program with a fixed environment, hand it a private file); working version, only lightly tested, the open cards of its CHECKLIST are known limits.
+FreeSynergy-Net/fs-lib-system-program 0.1.0 fs-lib-system-program
