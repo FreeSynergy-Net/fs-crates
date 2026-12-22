@@ -19,8 +19,7 @@ semver-skip-package fs-conformance checked-in=FreeSynergy-Net/fs-kernel-types/se
 FreeSynergy-Net/fs-kernel-objects 0.1.0 fs-object-model fs-objects
 FreeSynergy-Net/fs-jscalendar 0.1.0 fs-jscalendar
 FreeSynergy-Net/fs-lib-jscontact 0.1.0 fs-lib-jscontact
-FreeSynergy-Net/fs-lib-ballot 0.1.1 fs-lib-ballot fs-ballot
-semver-skip-package fs-ballot checked-in=FreeSynergy-Net/fs-lib-ballot/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
+FreeSynergy-Net/fs-lib-ballot 0.1.1 fs-lib-ballot
 FreeSynergy-Net/fs-tally 0.1.0 fs-tally
 FreeSynergy-Net/fs-lib-signature 0.1.0 fs-lib-signature
 FreeSynergy-Net/fs-lib-tuf 0.1.0 fs-lib-tuf
@@ -118,7 +117,7 @@ FreeSynergy-Net/fs-lib-rank 0.1.0 fs-lib-rank
 FreeSynergy-Net/fs-module-setting 0.7.0 fs-setting fs-settings-rpc
 
 # fs-lib-document (09.12.2026): the document model. fs-document-html (its path dependency lacks registry = "freesynergy") and fs-site (binary) stay out until fixed.
-FreeSynergy-Net/fs-lib-document 0.0.1 fs-document
+FreeSynergy-Net/fs-lib-document 0.0.2 fs-lib-document
 
 # fs-module-group (09.12.2026): the groups module; both crates have publish = ["freesynergy"], dependency order (fs-group first).
 FreeSynergy-Net/fs-module-group 0.1.0 fs-group fs-group-service
