@@ -141,3 +141,5 @@ FreeSynergy-Net/fs-module-capture 0.0.8 fs-module-capture
 semver-skip fs-module-capture xcap checked-in=FreeSynergy-Net/fs-module-capture/check/semver-all-features xcap needs wayland-sys, checked with all features in the publisher CI
 # fs-module-decision 0.0.2 (16.12.2026): first registry version (library crate); working version, only lightly tested.
 FreeSynergy-Net/fs-module-decision 0.0.2 fs-module-decision
+# fs-lib-scene-bevy 0.1.0 (22.12.2026): the Bevy wrapper behind the scene contracts, first registry version; working version, only lightly tested (landed on main cb56042, rows of both advisors).
+FreeSynergy-Net/fs-lib-scene-bevy 0.1.0 fs-lib-scene-bevy
