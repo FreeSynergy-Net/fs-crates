@@ -179,3 +179,5 @@ FreeSynergy-Net/fs-lib-archive-guard 0.0.1 fs-lib-archive-guard
 FreeSynergy-Net/fs-format-odf 0.0.1 fs-format-odf
 FreeSynergy-Net/fs-format-docx 0.0.1 fs-format-docx
 FreeSynergy-Net/fs-format-markdown-tasks 0.0.1 fs-format-markdown-tasks
+# fs-os-rpm 0.3.0 (23.12.2026): first registry release of the RPM OS crate (C3, release head fa18d5d8; one crate named like the repo).
+FreeSynergy-Net/fs-os-rpm 0.3.0 fs-os-rpm
