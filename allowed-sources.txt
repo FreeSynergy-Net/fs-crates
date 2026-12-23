@@ -171,3 +171,5 @@ FreeSynergy-Net/fs-lib-package-command 0.3.0 fs-lib-package-command
 FreeSynergy-Net/fs-module-message 0.1.0 fs-module-message-contract fs-message
 # fs-connection-mcp 0.0.1 (22.12.2026): first registry version of the MCP bridge crate; registry dependencies only (fs-rpc 0.14.4, fs-kernel-interfaces 0.8.5); working version, only lightly tested.
 FreeSynergy-Net/fs-connection-mcp 0.0.1 fs-connection-mcp
+# fs-os-unix 0.0.1 (23.12.2026): first registry version of the Unix OS crate of the OS layer (a pure library, one crate fs-os-unix-way; registry dependencies only: fs-kernel-way 0.15.0, fs-kernel-trusted-path 0.14.5); it blocks fs-kernel-rpc 0.16.0.
+FreeSynergy-Net/fs-os-unix 0.0.1 fs-os-unix-way
