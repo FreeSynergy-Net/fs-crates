@@ -96,6 +96,8 @@ FreeSynergy-Net/fs-kernel-rpc 0.15.0 fs-kernel-way
 # fs-kernel-words 0.17.0 (23.12.2026): first registry version of the words repo (the shared word lists and the mf2 binding); fs-kernel-settings 0.17.0: first registry version of the settings rules repo (write rules, locks, profiles, access); each is entered by its first tag.
 FreeSynergy-Net/fs-kernel-words 0.17.0 fs-kernel-words fs-kernel-mf2
 FreeSynergy-Net/fs-kernel-settings 0.17.0 fs-kernel-settings
+# fs-module-workflow 0.4.0 (23.12.2026): the workflows program's crates (the workflow service, client, import, run, door and host), checked by C9 against the Cargo.tomls of the repo; each is entered by its first tag.
+FreeSynergy-Net/fs-module-workflow 0.4.0 fs-workflow fs-workflow-client fs-workflow-import-swf fs-workflow-run fs-workflow-door fs-workflow-service fs-workflow-host
 # New repository fs-kernel-object-host (22.12.2026, object layer 1b S3): the one host that serves the kinds a module ships as a sheet. A tag >= 0.1.0 MUST contain the crate.
 FreeSynergy-Net/fs-kernel-object-host 0.1.0 fs-object-host
 # The repository was renamed fs-modules-person -> fs-module-person: ONE repo name on the lines (22.12.2026, for v0.8.0, the first tag under the new name; v0.1.0 to v0.7.2 were entered under the old name, the moved-tag check enters nothing twice).
