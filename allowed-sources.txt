@@ -90,6 +90,9 @@ FreeSynergy-Net/fs-kernel-rpc 0.5.0 fs-kernel-service-kit fs-kernel-providers
 FreeSynergy-Net/fs-kernel-rpc 0.6.0 fs-kernel-rights fs-kernel-service-shell
 # New crate of fs-kernel-rpc from 0.9.3 (21.12.2026, object layer 1b): fs-record-words (the shared record words; depends only on fs-types and fs-kernel-interfaces). A tag >= 0.9.3 MUST contain it.
 FreeSynergy-Net/fs-kernel-rpc 0.9.3 fs-record-words
+# New crates of fs-kernel-rpc from the 0.15.0 wave (23.12.2026): fs-kernel-trusted-path (renamed from fs-trusted-path, first registry version 0.14.5, per-crate tag fs-kernel-trusted-path-v0.14.5) and fs-kernel-way (the sealed Caller, 0.15.0). Per-crate tags: each is entered by its own tag.
+FreeSynergy-Net/fs-kernel-rpc 0.14.5 fs-kernel-trusted-path
+FreeSynergy-Net/fs-kernel-rpc 0.15.0 fs-kernel-way
 # New repository fs-kernel-object-host (22.12.2026, object layer 1b S3): the one host that serves the kinds a module ships as a sheet. A tag >= 0.1.0 MUST contain the crate.
 FreeSynergy-Net/fs-kernel-object-host 0.1.0 fs-object-host
 # The repository was renamed fs-modules-person -> fs-module-person: ONE repo name on the lines (22.12.2026, for v0.8.0, the first tag under the new name; v0.1.0 to v0.7.2 were entered under the old name, the moved-tag check enters nothing twice).
