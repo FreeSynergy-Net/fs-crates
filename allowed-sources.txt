@@ -93,6 +93,8 @@ FreeSynergy-Net/fs-kernel-rpc 0.9.3 fs-record-words
 # New crates of fs-kernel-rpc from the 0.15.0 wave (23.12.2026): fs-kernel-trusted-path (renamed from fs-trusted-path, first registry version 0.14.5, per-crate tag fs-kernel-trusted-path-v0.14.5) and fs-kernel-way (the sealed Caller, 0.15.0). Per-crate tags: each is entered by its own tag.
 FreeSynergy-Net/fs-kernel-rpc 0.14.5 fs-kernel-trusted-path
 FreeSynergy-Net/fs-kernel-rpc 0.15.0 fs-kernel-way
+# New crate of fs-kernel-rpc from the 0.16.0 wave (23.12.2026): fs-kernel-rpc-module-client (first release 0.16.0; fs-rpc, fs-kernel-service-shell and fs-kernel-service-kit are existing names). A tag >= 0.16.0 MUST contain it.
+FreeSynergy-Net/fs-kernel-rpc 0.16.0 fs-kernel-rpc-module-client
 # fs-kernel-words (23.12.2026): first registry version of the words repo (the shared word lists and the mf2 binding); fs-kernel-settings 0.17.0: first registry version of the settings rules repo (write rules, locks, profiles, access); each is entered by its first tag.
 # The tag fs-kernel-words-v0.17.0 / v0.17.0 is BURNT (its release run failed at startup: the caller template lacked permissions; 23.12.2026): the first registry version of the words repo and of fs-kernel-mf2 is 0.17.1, the burnt tag lies below it and is never entered.
 FreeSynergy-Net/fs-kernel-words 0.17.1 fs-kernel-words fs-kernel-mf2
