@@ -9,7 +9,7 @@
 # - `tool` (contents: read): builds fs-crate-index from the pinned fs-release, WITHOUT checkout of any source repo, WITHOUT cache; outputs its sha256.
 # - `package` (contents: read): runs the tool and builds the crates (foreign build code runs here, no write token here). Uploads only plan.txt and the .crate files.
 # - `enter` (contents: write): takes the tool from `tool`, checks it against the sha256 (red if it differs), enters the plan with a fixed toolchain, pushes.
-# Pin: every `uses:` of fs-release below is pinned BY HAND to the fs-release commit 06c96462da957f4da94279312599ca890b6b0302 (it contains `crates/fs-crate-index` and `actions/semver-baseline`); change the pin only by a reviewed pull request.
+# Pin: every `uses:` of fs-release below is pinned BY HAND to the fs-release commit 7ace83d72dd569f77f8f7bbc8b754a4fbe8265f5 (it contains `crates/fs-crate-index` and `actions/semver-baseline`); change the pin only by a reviewed pull request.
 name: index
 on:
   schedule:
@@ -62,7 +62,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: FreeSynergy-Net/fs-tool-release
-          ref: 06c96462da957f4da94279312599ca890b6b0302
+          ref: 7ace83d72dd569f77f8f7bbc8b754a4fbe8265f5
           path: fs-release-src
           persist-credentials: false
       # built INSIDE fs-release-src: cargo reads `.cargo/config.toml` (registry `freesynergy`, needed by fs-blueprint) from the working directory, not from the manifest's directory
