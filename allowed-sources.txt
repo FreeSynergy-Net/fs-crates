@@ -175,3 +175,7 @@ FreeSynergy-Net/fs-connection-mcp 0.0.1 fs-connection-mcp
 FreeSynergy-Net/fs-os-unix 0.0.1 fs-os-unix-way
 # fs-lib-archive-guard 0.0.1 (23.12.2026): first registry version of the archive guard library (zip64 refused, entries counted while inflating; C15, cut CUT-archive-guard, Advisor1 YES); the crate name is the repo name.
 FreeSynergy-Net/fs-lib-archive-guard 0.0.1 fs-lib-archive-guard
+# fs-format-odf, fs-format-docx and fs-format-markdown-tasks 0.0.1 (23.12.2026): first registry versions of three format libraries (one crate each, named like the repo; C15); they depend on fs-lib-archive-guard (line above) where they read containers.
+FreeSynergy-Net/fs-format-odf 0.0.1 fs-format-odf
+FreeSynergy-Net/fs-format-docx 0.0.1 fs-format-docx
+FreeSynergy-Net/fs-format-markdown-tasks 0.0.1 fs-format-markdown-tasks
