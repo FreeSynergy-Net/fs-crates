@@ -173,3 +173,5 @@ FreeSynergy-Net/fs-module-message 0.1.0 fs-module-message-contract fs-message
 FreeSynergy-Net/fs-connection-mcp 0.0.1 fs-connection-mcp
 # fs-os-unix 0.0.1 (23.12.2026): first registry version of the Unix OS crate of the OS layer (a pure library, one crate fs-os-unix-way; registry dependencies only: fs-kernel-way 0.15.0, fs-kernel-trusted-path 0.14.5); it blocks fs-kernel-rpc 0.16.0.
 FreeSynergy-Net/fs-os-unix 0.0.1 fs-os-unix-way
+# fs-lib-archive-guard 0.0.1 (23.12.2026): first registry version of the archive guard library (zip64 refused, entries counted while inflating; C15, cut CUT-archive-guard, Advisor1 YES); the crate name is the repo name.
+FreeSynergy-Net/fs-lib-archive-guard 0.0.1 fs-lib-archive-guard
