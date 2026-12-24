@@ -185,3 +185,8 @@ FreeSynergy-Net/fs-format-markdown-tasks 0.0.1 fs-format-markdown-tasks
 FreeSynergy-Net/fs-os-rpm 0.3.0 fs-os-rpm
 # fs-lib-package-spec 0.0.1 (24.12.2026): first registry version of the shared package description (files, links, relations, replaced packages) with the floors a package must keep; working version, only lightly tested, the open cards of its CHECKLIST are known limits.
 FreeSynergy-Net/fs-lib-package-spec 0.0.1 fs-lib-package-spec
+# fs-format-targz, fs-format-rpm, fs-format-deb, fs-format-msi 0.0.1 (24.12.2026): first registry versions of the package file formats (a tar.gz reader, the RPM, DEB and MSI writers), on the registry version of fs-lib-package-spec 0.0.1; working versions, only lightly tested, the open cards of their CHECKLISTs are known limits. The RPM keeps one counted exception for wasm32 (upstream issue rpm-rs/rpm-rs#394).
+FreeSynergy-Net/fs-format-targz 0.0.1 fs-format-targz
+FreeSynergy-Net/fs-format-rpm 0.0.1 fs-format-rpm
+FreeSynergy-Net/fs-format-deb 0.0.1 fs-format-deb
+FreeSynergy-Net/fs-format-msi 0.0.1 fs-format-msi
