@@ -191,3 +191,7 @@ FreeSynergy-Net/fs-format-targz 0.0.1 fs-format-targz
 FreeSynergy-Net/fs-format-rpm 0.0.1 fs-format-rpm
 FreeSynergy-Net/fs-format-deb 0.0.1 fs-format-deb
 FreeSynergy-Net/fs-format-msi 0.0.1 fs-format-msi
+# fs-module-git 0.1.0 (25.12.2026): the git read library (one crate, publish = ["freesynergy"]); tag v0.1.0 peels to 61dc33b4009c12d1f029244414651636439483f0.
+FreeSynergy-Net/fs-module-git 0.1.0 fs-module-git
+# fs-os-linux 0.0.1 (25.12.2026): the Linux OS leaf (one crate, publish = ["freesynergy"]); tag v0.0.1 peels to 811c8766afe69c658257cd9e0e4260e50e0bfb4e.
+FreeSynergy-Net/fs-os-linux 0.0.1 fs-os-linux
