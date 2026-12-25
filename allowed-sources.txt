@@ -58,7 +58,11 @@ FreeSynergy-Net/fs-kernel-interfaces 0.7.0 fs-kernel-actor-kinds fs-kernel-agree
 # fs-kernel-interfaces 0.7.1 (15.12.2026): three NEW publishable crates, first registry version 0.7.1 (packages after the crates they depend on: decision, registry, catalogs, fixture-kit are on the lines above). Part A+B only; the contract crates and the gantt part follow in 0.7.2.
 FreeSynergy-Net/fs-kernel-interfaces 0.7.1 fs-kernel-storage fs-kernel-license fs-kernel-os
 # fs-kernel-interfaces 0.7.2 (15.12.2026): two NEW publishable crates, first registry versions, risk before guard (guard depends on risk); the weather-source contract crate (WX-1) follows.
-FreeSynergy-Net/fs-kernel-interfaces 0.7.2 fs-kernel-risk fs-kernel-guard fs-kernel-weather-source
+FreeSynergy-Net/fs-kernel-interfaces 0.7.2 fs-kernel-risk fs-kernel-weather-source
+# fs-kernel-guard (first registry version 0.7.2, last 0.10.0) leaves the workspace at 0.11.0: its own line ends at 0.10.0 (inclusive), so a lockstep tag from 0.11.0 does not demand it; risk and weather-source above stay open.
+FreeSynergy-Net/fs-kernel-interfaces 0.7.2 until=0.10.0 fs-kernel-guard
+# fs-kernel-interfaces 0.10.0 (25.12.2026): ONE NEW publishable crate, fs-kernel-guard-contract (the contract crate of the guard; first registry version 0.10.0; registry dependencies fs-kernel-decision, fs-kernel-interfaces, fs-kernel-risk, fs-kernel-registry, fs-kernel-signing, fs-kernel-types, optional fs-kernel-fixture-kit, are all in the index).
+FreeSynergy-Net/fs-kernel-interfaces 0.10.0 fs-kernel-guard-contract
 # fs-kernel-interfaces 0.8.3 (22.12.2026): ONE NEW publishable crate, fs-kernel-connection (CONTRACT-connection.md section 2), first registry version 0.8.3; fs-kernel-events 0.8.3 depends on it, so it enters before the events crate.
 FreeSynergy-Net/fs-kernel-interfaces 0.8.3 fs-kernel-connection
 FreeSynergy-Net/fs-lib-delivery 0.0.1 fs-delivery
