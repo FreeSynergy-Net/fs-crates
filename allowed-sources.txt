@@ -212,3 +212,5 @@ FreeSynergy-Net/fs-os-linux 0.0.1 fs-os-linux
 FreeSynergy-Net/fs-git-host-local 0.1.0 fs-git-host-local
 # fs-lib-actor-kinds 0.0.2 (25.12.2026): the actor kinds library (the graph of actor kinds; one crate, publish = ["freesynergy"]); registry dependencies only: fs-kernel-actor-kinds 0.9.1, fs-kernel-registry 0.8.7, fs-kernel-decision 0.8.9, fs-kernel-types 0.2.5. First tag v0.0.2 (the repo has no tag yet).
 FreeSynergy-Net/fs-lib-actor-kinds 0.0.2 fs-lib-actor-kinds
+# fs-core-registry 0.1.0 (26.12.2026): the first repo of the new core, one workspace of five crates (all publish = ["freesynergy"], version 0.1.0 from the workspace): fs-core-code (error codes), fs-core-time, fs-core-value (the generic values; depends on fs-core-code), fs-core-command (the command and the answer; depends on fs-core-value) and fs-core-registry (no registry dependency). Dependency order on the line; the connector and the door repos name these by version and registry.
+FreeSynergy-Net/fs-core-registry 0.1.0 fs-core-code fs-core-time fs-core-value fs-core-command fs-core-registry
