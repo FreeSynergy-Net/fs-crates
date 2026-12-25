@@ -203,3 +203,5 @@ FreeSynergy-Net/fs-format-msi 0.0.1 fs-format-msi
 FreeSynergy-Net/fs-module-git 0.1.0 fs-module-git
 # fs-os-linux 0.0.1 (25.12.2026): the Linux OS leaf (one crate, publish = ["freesynergy"]); tag v0.0.1 peels to 811c8766afe69c658257cd9e0e4260e50e0bfb4e.
 FreeSynergy-Net/fs-os-linux 0.0.1 fs-os-linux
+# fs-git-host-local 0.1.0 (25.12.2026): the local git host, one crate (publish = ["freesynergy"]); registry dependencies only: fs-module-git 0.1.0 (feature kit; line above) and fs-kernel-types 0.2.5. The name stays fs-git-host-local (family fs-git-host-).
+FreeSynergy-Net/fs-git-host-local 0.1.0 fs-git-host-local
