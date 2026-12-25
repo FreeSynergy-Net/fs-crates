@@ -2,7 +2,9 @@
 # One line: <owner/repo> <first version> <package> [<package> ...]   (packages in dependency order: a package may depend only on those before it)
 # Only tags >= the first version are taken (older tags are never entered later). Change this file ONLY by a reviewed pull request (CODEOWNERS).
 # fs-kernel-types (R-1 rename stage 2, 14.12.2026): the new crate names and the three generated POINTER crates of the old names (workspace members crates/pointers/*; the semver gate does not follow `pub use`, so each pointer has a semver-skip-package line, judged by the floors F1-F3 of docs/crate-index.md in fs-tool-release; the lines go at R-7).
-FreeSynergy-Net/fs-kernel-types 0.1.11 fs-kernel-types fs-kernel-types-conformance fs-kernel-types-records fs-types fs-records fs-conformance
+FreeSynergy-Net/fs-kernel-types 0.1.11 until=0.2.6 fs-kernel-types fs-kernel-types-conformance fs-kernel-types-records fs-types fs-records fs-conformance
+# fs-kernel-types 0.2.7 (24.12.2026, review card K1): the three pointer crates fs-types, fs-records, fs-conformance ride the workspace version but get NO new release: the line above ends at v0.2.6 (their last version), the line below names only the crates the tag publishes under their new names (publish = ["freesynergy"] at the tag head 5b41d757; the time-zone crate stays on its own line from 0.1.19). The semver-skip-package lines below name the pointers, which stay on the first line. Needs the `until=` reader of the tool (fs-tool-release f7ca5f42) in index.yml.
+FreeSynergy-Net/fs-kernel-types 0.2.7 fs-kernel-types fs-kernel-types-conformance fs-kernel-types-records
 FreeSynergy-Net/fs-kernel-types 0.1.19 fs-kernel-types-time-zone
 semver-skip-package fs-types checked-in=FreeSynergy-Net/fs-kernel-types/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
 semver-skip-package fs-records checked-in=FreeSynergy-Net/fs-kernel-types/semver/semver pub use re-export of the new crate, T2 probe actions/pointer-probe replaces the semver check; removed at R-7
