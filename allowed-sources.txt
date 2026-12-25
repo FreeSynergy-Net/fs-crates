@@ -148,7 +148,8 @@ FreeSynergy-Net/fs-lib-document 0.0.2 fs-lib-document
 FreeSynergy-Net/fs-module-group 0.1.0 fs-group fs-group-service
 # fs-module-movie 0.0.1 (15.12.2026): first registry version, two crates in dependency order; working version, only lightly tested.
 # The service crate fs-movie-service is publish = false (b9 ruling 15.12.2026: its include_str of ../../catalog cannot be packaged); only the module crate is published (as for document and recipe).
-FreeSynergy-Net/fs-module-movie 0.0.1 fs-movie-module
+# fs-module-movie 0.1.0 (25.12.2026): the module became a SHEET module (root commands.toml and metainfo.xml, no Cargo.toml, no crate): the line ends at v0.0.2 (inclusive), its last version with a crate. Without `until=` the scan asked for fs-movie-module at v0.1.0 and cargo metadata failed (index run 51813312330).
+FreeSynergy-Net/fs-module-movie 0.0.1 until=0.0.2 fs-movie-module
 # fs-module-picture 0.0.1 (15.12.2026): first registry version, crates in dependency order; working version, only lightly tested.
 FreeSynergy-Net/fs-module-picture 0.0.1 fs-picture-module fs-picture-store
 
