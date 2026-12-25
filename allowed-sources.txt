@@ -62,7 +62,9 @@ FreeSynergy-Net/fs-kernel-interfaces 0.7.2 fs-kernel-risk fs-kernel-weather-sour
 # fs-kernel-guard (first registry version 0.7.2, last 0.10.0) leaves the workspace at 0.11.0: its own line ends at 0.10.0 (inclusive), so a lockstep tag from 0.11.0 does not demand it; risk and weather-source above stay open.
 FreeSynergy-Net/fs-kernel-interfaces 0.7.2 until=0.10.0 fs-kernel-guard
 # fs-kernel-interfaces 0.10.0 (25.12.2026): ONE NEW publishable crate, fs-kernel-guard-contract (the contract crate of the guard; first registry version 0.10.0; registry dependencies fs-kernel-decision, fs-kernel-interfaces, fs-kernel-risk, fs-kernel-registry, fs-kernel-signing, fs-kernel-types, optional fs-kernel-fixture-kit, are all in the index).
-FreeSynergy-Net/fs-kernel-interfaces 0.10.0 fs-kernel-guard-contract
+# fs-kernel-guard-contract (26.12.2026): the first tag fs-kernel-guard-contract-v0.11.0 does not compile against the index (unresolved import fs_kernel_decision::OperatorKind, against the indexed fs-kernel-decision 0.8.9) and its scan stopped every later tag. The kernel is frozen (no new tag of fs-kernel-*), so the first version moves past that tag: nothing of fs-kernel-guard-contract is entered until a fixed tag >= 0.11.1 exists.
+FreeSynergy-Net/fs-kernel-interfaces 0.11.1 fs-kernel-guard-contract
+# Notes only (26.12.2026): the scan skips these tags because `check` is not green at the tag commit; no line changes: FreeSynergy-Net/fs-kernel-interfaces v0.6.2 (e3a24279), fs-kernel-interfaces-v0.10.1 (b1ddcf4e), fs-kernel-interfaces-v0.10.2 (9b3e21ec), FreeSynergy-Net/fs-scene-transport-shm v0.2.0 (5427aa5b), FreeSynergy-Net/fs-module-planning v0.7.3 (aef37242).
 # fs-kernel-interfaces 0.8.3 (22.12.2026): ONE NEW publishable crate, fs-kernel-connection (CONTRACT-connection.md section 2), first registry version 0.8.3; fs-kernel-events 0.8.3 depends on it, so it enters before the events crate.
 FreeSynergy-Net/fs-kernel-interfaces 0.8.3 fs-kernel-connection
 FreeSynergy-Net/fs-lib-delivery 0.0.1 fs-delivery
