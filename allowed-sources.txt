@@ -20,7 +20,7 @@ semver-skip-package fs-conformance checked-in=FreeSynergy-Net/fs-kernel-types/se
 # The repository was renamed fs-objects -> fs-kernel-objects: ONE repo name on the line (21.12.2026, for v0.4.0, the first tag under the new name). v0.1.0 to v0.3.0 were entered under `FreeSynergy-Net/fs-objects`; the moved-tag check finds no record under the new name for them and enters nothing twice (as for fs-kernel-interfaces above).
 FreeSynergy-Net/fs-kernel-objects 0.1.0 until=0.6.0 fs-object-model fs-objects
 # fs-kernel-objects 0.7.0 (25.12.2026): the package fs-object-model becomes fs-object (crate fs_object); fs-objects depends on it, so fs-object comes first. Both have publish = ["freesynergy"]; `until=0.6.0` is the last version of the old line (inclusive).
-FreeSynergy-Net/fs-kernel-objects 0.7.0 fs-object fs-objects
+FreeSynergy-Net/fs-kernel-objects 0.7.0 until=0.8.0 fs-object fs-objects
 FreeSynergy-Net/fs-jscalendar 0.1.0 fs-jscalendar
 FreeSynergy-Net/fs-lib-jscontact 0.1.0 fs-lib-jscontact
 FreeSynergy-Net/fs-lib-ballot 0.1.1 fs-lib-ballot
@@ -214,3 +214,7 @@ FreeSynergy-Net/fs-git-host-local 0.1.0 fs-git-host-local
 FreeSynergy-Net/fs-lib-actor-kinds 0.0.2 fs-lib-actor-kinds
 # fs-core-registry 0.1.0 (26.12.2026): the first repo of the new core, one workspace of five crates (all publish = ["freesynergy"], version 0.1.0 from the workspace): fs-core-code (error codes), fs-core-time, fs-core-value (the generic values; depends on fs-core-code), fs-core-command (the command and the answer; depends on fs-core-value) and fs-core-registry (no registry dependency). Dependency order on the line; the connector and the door repos name these by version and registry.
 FreeSynergy-Net/fs-core-registry 0.1.0 fs-core-code fs-core-time fs-core-value fs-core-command fs-core-registry
+# fs-core-object 0.9.0 (26.12.2026): the object core, which takes the packages fs-object and fs-objects over from fs-kernel-objects (whose line above ends at v0.8.0, its last tag, `until=` inclusive, so only ONE open line names each package), one workspace of two crates at main 82143354 (both publish = ["freesynergy"], version 0.9.0 from the workspace): fs-object (the object value; registry dependencies fs-core-value and fs-core-time) and fs-objects (the object store; registry dependencies fs-core-code, fs-core-time and fs-core-value). Neither depends on the other. The host and serve crates of release 2 are not members yet and get their own line change when they are.
+FreeSynergy-Net/fs-core-object 0.9.0 fs-object fs-objects
+# fs-core-connector 0.1.0 (26.12.2026): the connector of the core, one workspace; three publishable crates (publish = ["freesynergy"], version 0.1.0 from the workspace) in dependency order: fs-core-contract (the call, stamp and answer; registry dependencies on the core), fs-core-os (the OS facts; depends on fs-core-contract) and fs-core-connector (frames, hello, accept, serve, client; depends on fs-core-contract and fs-core-os). The generator crate regenerate (fs-core-contract-regenerate) is publish = false and not listed.
+FreeSynergy-Net/fs-core-connector 0.1.0 fs-core-contract fs-core-os fs-core-connector
