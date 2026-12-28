@@ -281,4 +281,4 @@ FreeSynergy-Net/fs-signing-tuf 0.1.0 fs-signing-tuf
 FreeSynergy-Net/fs-format-fsp 0.1.0 fs-format-fsp
 FreeSynergy-Net/fs-os-root 0.1.0 fs-os-contract
 FreeSynergy-Net/fs-os-unix 0.1.0 fs-os-unix-peer
-FreeSynergy-Net/fs-module-packages 0.1.0 fs-packages-install-plan
+FreeSynergy-Net/fs-module-packages 0.7.0 fs-packages-install-plan
