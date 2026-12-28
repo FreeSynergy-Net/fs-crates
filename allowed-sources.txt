@@ -215,17 +215,9 @@ FreeSynergy-Net/fs-lib-actor-kinds 0.0.2 fs-lib-actor-kinds
 # fs-core-registry 0.1.0 (26.12.2026): the first repo of the new core, one workspace of five crates (all publish = ["freesynergy"], version 0.1.0 from the workspace): fs-core-code (error codes), fs-core-time, fs-core-value (the generic values; depends on fs-core-code), fs-core-command (the command and the answer; depends on fs-core-value) and fs-core-registry (no registry dependency). Dependency order on the line; the connector and the door repos name these by version and registry.
 FreeSynergy-Net/fs-core-registry 0.1.0 fs-core-code fs-core-time fs-core-value fs-core-command fs-core-registry
 # fs-core-object 0.9.0 (26.12.2026): the object core, which takes the packages fs-object and fs-objects over from fs-kernel-objects (whose line above ends at v0.8.0, its last tag, `until=` inclusive, so only ONE open line names each package), one workspace of two crates at main 82143354 (both publish = ["freesynergy"], version 0.9.0 from the workspace): fs-object (the object value; registry dependencies fs-core-value and fs-core-time) and fs-objects (the object store; registry dependencies fs-core-code, fs-core-time and fs-core-value). Neither depends on the other. The host and serve crates of release 2 are not members yet and get their own line change when they are.
-FreeSynergy-Net/fs-core-object 0.9.0 fs-object fs-objects fs-core-object-host
-# fs-core-connector 0.1.0 (26.12.2026): the connector of the core, one workspace; three publishable crates (publish = ["freesynergy"], version 0.1.0 from the workspace) in dependency order: fs-core-contract (the call, stamp and answer; registry dependencies on the core), fs-core-os (the OS facts; depends on fs-core-contract) and fs-core-connector (frames, hello, accept, serve, client; depends on fs-core-contract and fs-core-os). The generator crate regenerate (fs-core-contract-regenerate) is publish = false and not listed.
-FreeSynergy-Net/fs-core-connector 0.1.0 fs-core-contract fs-core-os fs-core-connector fs-core-install-plan
-# Core wave (28.12.2026, the sprint lock landings; INDEX-NEEDS table): one line for every repo of the new line that will put crates into the index. A line for a repo that gets no tag in this wave costs nothing; a package named here and not yet in its repo is refused by the tag run, never entered. Each line names the packages that carry `publish = ["freesynergy"]` at the heads read on 28.12. in dependency order; first version = the version of the first tag. The core-object line above also takes the host crate (its tag waits for the door and connector tags; the serve crate becomes fs-connection-local-serve). The format family follows the split repos of the 28.12. renames: the crates that stay in the base repo are fs-format, fs-format-finding and fs-format-reader (line under the repo name it will carry); the others have a line under their own repo. fs-format-sheet, fs-format-program-file, fs-format-path, fs-format-markdown and fs-format-shortcut get a line when their repos exist. The repos created 28.12. that are still empty carry one package of the repo's name at 0.1.0; the line is corrected in the same reviewed change as the first tag if the crate set differs.
-FreeSynergy-Net/fs-core-compositor 0.1.0 fs-core-compositor-contract fs-core-compositor-sources fs-core-compositor fs-core-compositor-kit
-FreeSynergy-Net/fs-core-door 0.1.0 fs-core-door-client fs-core-door-guard fs-core-door-keys fs-core-door-service fs-core-door-plan-key fs-core-door-signing fs-core-door-session fs-core-door-wiring
-FreeSynergy-Net/fs-core-engine 0.1.0 fs-core-engine-contract fs-core-engine-kit
+FreeSynergy-Net/fs-core-object 0.9.0 fs-object fs-objects
+# Core wave (28.12.2026, the sprint lock landings; INDEX-NEEDS table): one line for every repo of the new line that will put crates into the index. A line for a repo that gets no tag in this wave costs nothing; a package named here and not yet in its repo is refused by the tag run, never entered. Each line names the packages that carry `publish = ["freesynergy"]` at the heads read on 28.12. in dependency order; first version = the version of the first tag. The unreleased core names (fs-core-connector, -contract, -os, -install-plan, -door-*, -compositor*, -engine-*, -format-*, -module, -starter, -object-host, -object-serve) get NO line: they are renamed before any tag (index lines are permanent); the connector line of 26.12. is replaced by the fs-connection-local line below. The format family follows the split repos of the 28.12. renames: the crates that stay in the base repo are fs-format, fs-format-finding and fs-format-reader (line under the repo name it will carry); the others have a line under their own repo. fs-format-sheet, fs-format-program-file, fs-format-path, fs-format-markdown and fs-format-shortcut get a line when their repos exist. The repos created 28.12. that are still empty carry one package of the repo's name at 0.1.0; the line is corrected in the same reviewed change as the first tag if the crate set differs.
 FreeSynergy-Net/fs-format 0.1.0 fs-format fs-format-finding fs-format-reader
-FreeSynergy-Net/fs-core-module 0.1.0 fs-core-module
-FreeSynergy-Net/fs-core-starter 0.1.0 fs-core-starter
-FreeSynergy-Net/fs-core-component 0.0.1 fs-core-component fs-core-components
 FreeSynergy-Net/fs-format-appstream 0.1.0 fs-format-appstream
 FreeSynergy-Net/fs-format-package-catalog 0.1.0 fs-format-package-catalog
 FreeSynergy-Net/fs-module-repositories 0.1.0 fs-module-repository-kinds fs-module-repository-signed
@@ -234,12 +226,12 @@ FreeSynergy-Net/fs-object-email-address 0.1.0 fs-object-email-address
 FreeSynergy-Net/fs-object-language-tag 0.1.0 fs-object-language-tag
 FreeSynergy-Net/fs-object-phone-number 0.1.0 fs-object-phone-number
 FreeSynergy-Net/fs-module-calendar 0.0.1 fs-module-calendar-systems
-FreeSynergy-Net/fs-module-workflow 0.5.0 fs-workflow-act fs-workflow-act-client fs-workflow-act-handler fs-workflow-programs fs-workflow-programs-handler fs-workflow-runner fs-workflow-door-bridge fs-workflow-mcp fs-workflow-plan fs-workflow-notation fs-workflow-runlog-host fs-workflow-starter
+FreeSynergy-Net/fs-module-workflow 0.5.0 fs-workflow-act fs-workflow-act-client fs-workflow-act-handler fs-workflow-programs fs-workflow-programs-handler fs-workflow-runner fs-workflow-door-bridge fs-workflow-mcp fs-workflow-plan fs-workflow-notation fs-workflow-runlog-host fs-workflow-starter fs-workflow-maker
 FreeSynergy-Net/fs-object-text 0.1.0 fs-object-text
 FreeSynergy-Net/fs-engine-blinc 0.0.1 fs-engine-blinc
-FreeSynergy-Net/fs-compositor 0.1.0 fs-compositor
-FreeSynergy-Net/fs-connection-local 0.1.0 fs-connection-local fs-connection-local-serve
-FreeSynergy-Net/fs-engine 0.1.0 fs-engine
+FreeSynergy-Net/fs-compositor 0.1.0 fs-compositor-contract fs-compositor-sources fs-compositor fs-compositor-kit fs-compositor-component
+FreeSynergy-Net/fs-connection-local 0.1.0 fs-connection-local fs-connection-local-contract fs-connection-local-serve
+FreeSynergy-Net/fs-engine 0.1.0 fs-engine-contract fs-engine-kit
 FreeSynergy-Net/fs-engine-bevy 0.1.0 fs-engine-bevy
 FreeSynergy-Net/fs-format-apk 0.1.0 fs-format-apk
 FreeSynergy-Net/fs-format-command-line 0.1.0 fs-format-command-line
@@ -262,7 +254,7 @@ FreeSynergy-Net/fs-format-tuf 0.1.0 fs-format-tuf
 FreeSynergy-Net/fs-format-vcard 0.1.0 fs-format-vcard
 FreeSynergy-Net/fs-format-wasm 0.1.0 fs-format-wasm
 FreeSynergy-Net/fs-module-code-items 0.1.0 fs-module-code-items
-FreeSynergy-Net/fs-module-door 0.1.0 fs-module-door
+FreeSynergy-Net/fs-module-door 0.1.0 fs-door-client fs-door-guard fs-door-keys fs-door-service fs-door-plan-key fs-door-signing fs-door-session fs-door-wiring fs-door-wiring-kit
 FreeSynergy-Net/fs-module-languages 0.1.0 fs-module-languages
 FreeSynergy-Net/fs-object-amount 0.1.0 fs-object-amount
 FreeSynergy-Net/fs-object-clock 0.1.0 fs-object-clock
@@ -287,3 +279,6 @@ FreeSynergy-Net/fs-operator 0.1.0 fs-operator
 FreeSynergy-Net/fs-operator-signature 0.1.0 fs-operator-signature
 FreeSynergy-Net/fs-signing-tuf 0.1.0 fs-signing-tuf
 FreeSynergy-Net/fs-format-fsp 0.1.0 fs-format-fsp
+FreeSynergy-Net/fs-os-root 0.1.0 fs-os-contract
+FreeSynergy-Net/fs-os-unix 0.1.0 fs-os-unix-peer
+FreeSynergy-Net/fs-module-packages 0.1.0 fs-packages-install-plan
