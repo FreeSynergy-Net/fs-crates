@@ -277,7 +277,7 @@ FreeSynergy-Net/fs-object-tile 0.1.0 fs-object-tile
 FreeSynergy-Net/fs-object-time-zone 0.1.0 fs-object-time-zone
 FreeSynergy-Net/fs-object-unit 0.1.0 fs-object-unit
 FreeSynergy-Net/fs-operator 0.1.0 fs-operator
-FreeSynergy-Net/fs-operator-signature 0.1.0 fs-operator-signature
+FreeSynergy-Net/fs-operator-signature 0.1.0 fs-operator-signature-tuf
 FreeSynergy-Net/fs-signing-tuf 0.1.0 fs-signing-tuf
 FreeSynergy-Net/fs-format-fsp 0.1.0 fs-format-fsp
 FreeSynergy-Net/fs-os-root 0.1.0 fs-os-contract
